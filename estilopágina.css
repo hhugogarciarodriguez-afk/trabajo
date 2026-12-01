@@ -38,7 +38,7 @@ strong:first-of-type {
  }
 
  strong:nth-of-type(7) {
-        color: greenyellow
+        color: rgb(149, 216, 48)
  }
 
  strong:nth-of-type(8) {
@@ -58,7 +58,7 @@ strong:first-of-type {
  }
 
  strong:nth-of-type(12) {
-        color: yellow
+        color: rgba(255, 230, 0, 0.767)
  }
     
  strong:nth-of-type(13) {
@@ -76,10 +76,15 @@ strong:first-of-type {
  a,li {
     text-decoration: none;
     color: black;
+    text-indent: 50px;
+    list-style-type: none;
  }
 
    a:hover {
         text-decoration: underline;
         color: blue;
     }
-    
+
+table {
+    border: collapse 1px solid 1px black;
+}
