@@ -13,65 +13,65 @@ h3 {
     text-shadow: 0.5px 0.5px 0 black;
 }
 
-strong:first-of-type {
+ strong:first-of-type {
         color: darkgray;    
- }
+}
 
  strong:nth-of-type(2) {
         color: brown
-  }
+}
     
  strong:nth-of-type(3) {
         color: cornflowerblue
- }
+}
 
   strong:nth-of-type(4) {
         color: purple
- }
+}
 
  strong:nth-of-type(5) {
         color: goldenrod
- }
+}
 
  strong:nth-of-type(6) {
         color: burlywood
- }
+}
 
  strong:nth-of-type(7) {
         color: rgb(149, 216, 48)
- }
+}
 
  strong:nth-of-type(8) {
         color: darkorchid
- }
+}
 
  strong:nth-of-type(9) {
         color: red
- }
+}
 
  strong:nth-of-type(10) {
         color: blue
- }
+}
 
  strong:nth-of-type(11) {
         color: green
- }
+}
 
  strong:nth-of-type(12) {
         color: rgba(255, 230, 0, 0.767)
- }
+}
     
  strong:nth-of-type(13) {
         color: palevioletred
- }
+}
 
  strong:nth-of-type(14) {
         color: cyan
- }
+}
 
  strong:nth-of-type(15) {
         color: navy
- }
+}
 
  a,li {
     text-decoration: none;
