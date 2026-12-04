@@ -97,59 +97,59 @@ table,th,td {
        }
 
         th:nth-of-type(3) {
-        color: brown
+        color: brown;
         }
     
        th:nth-of-type(4) {
-        color: cornflowerblue
+        color: cornflowerblue;
        }
 
         th:nth-of-type(5) {
-        color: purple
+        color: purple;
         }
 
        th:nth-of-type(6) {
-        color: goldenrod
+        color: goldenrod;
        }
 
        th:nth-of-type(7) {
-        color: burlywood
+        color: burlywood;
         }
 
         th:nth-of-type(8) {
-        color: rgb(149, 216, 48)
+        color: rgb(149, 216, 48);
         }
 
         th:nth-of-type(9) {
-        color: darkorchid
+        color: darkorchid;
         }
 
         th:nth-of-type(10) {
-        color: red
+        color: red;
         }
 
         th:nth-of-type(11) {
-        color: blue
+        color: blue;
         }
 
         th:nth-of-type(12) {
-        color: green
+        color: green;
         }
 
         th:nth-of-type(13) {
-        color: rgba(255, 230, 0, 0.767)
+        color: rgba(255, 230, 0, 0.767);
         }
     
         th:nth-of-type(14) {
-        color: palevioletred
+        color: palevioletred;
         }
 
         th:nth-of-type(15) {
-        color: cyan
+        color: cyan;
         }
 
         th:nth-of-type(16) {
-        color: navy
+        color: navy;
        }
        }
 
@@ -159,59 +159,59 @@ table,th,td {
        }
 
        th:nth-of-type(2) {
-        color: brown
+        color: brown;
        }
     
        th:nth-of-type(3) {
-        color: cornflowerblue
+        color: cornflowerblue;
        }
 
        th:nth-of-type(4) {
-        color: purple
+        color: purple;
        }
 
        th:nth-of-type(5) {
-        color: goldenrod
+        color: goldenrod;
        }
 
        th:nth-of-type(6) {
-        color: burlywood
+        color: burlywood;
        }
 
        th:nth-of-type(7) {
-        color: rgb(149, 216, 48)
+        color: rgb(149, 216, 48);
        }
 
        th:nth-of-type(8) {
-        color: darkorchid
+        color: darkorchid;
        }
 
        th:nth-of-type(9) {
-        color: red
+        color: red;
        }
 
        th:nth-of-type(10) {
-        color: blue
+        color: blue;
        }
 
        th:nth-of-type(11) {
-        color: green
+        color: green;
        }
 
        th:nth-of-type(12) {
-        color: rgba(255, 230, 0, 0.767)
+        color: rgba(255, 230, 0, 0.767);
        }
     
        th:nth-of-type(13) {
-        color: palevioletred
+        color: palevioletred;
        }
 
        th:nth-of-type(14) {
-        color: cyan
+        color: cyan;
        }
 
        th:nth-of-type(15) {
-        color: navy
+        color: navy;
        }
        }
 }
