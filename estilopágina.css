@@ -86,5 +86,5 @@ strong:first-of-type {
     }
 
 table {
-    border: collapse 1px solid 1px black;
+    border: 1px solid 1px black;
 }
