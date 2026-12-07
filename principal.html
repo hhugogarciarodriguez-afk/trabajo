@@ -7,152 +7,65 @@
     </head>
     <body>
         <h1>1ª Generación de Pokemon</h1>
+        <p>Esta página es una microguía de mecanicas y de los pokemons de la 1ª Generación, recogiendo los juegos de Pokemon Rojo, Azul y Amarillo, de lanzamiento internacional</p>
         <h2>Mecanicas</h2>
         <h3>Tipos de los pokemon y ataques</h3>
         <p>Cada pokemon y ataque tiene unos tipos asociados a estos, habiendo un total de 15: <strong>normal</strong>, <strong>lucha</strong>, <strong>volador</strong>,<br>
-        <strong>veneno</strong>, <strong>tierra</strong>, <strong>roca</strong>, <strong>bicho</strong>, <strong>fantasma</strong>, <strong>fuego</strong>, <strong>agua</strong> ,<strong>planta</strong>, <strong>eléctrico</strong>, <strong>psíquico</strong>, <strong>hielo</strong> o <strong>dragón</strong>
+        <strong>veneno</strong>, <strong>tierra</strong>, <strong>roca</strong>, <strong>bicho</strong>, <strong>fantasma</strong>, <strong>fuego</strong>, <strong>agua</strong> ,<strong>planta</strong>, <strong>eléctrico</strong>, <strong>psíquico</strong>, <strong>hielo</strong> o <strong>dragón</strong>. <br>
        
         Cada tipo tiene una serie de ventajas contra otros, donde ataques de un tipo específico causarán<br>
         más o menos daño a un pokemon dependiendo de su tipo, a esto se le llama eficacia, y conlleva a 4 situaciones:<br>
         <ol>
             <li>Un ataque es neutro contra el objetivo (x1).</li>
-            <li>Un ataque es supereficaz contra el objetivo, y este recibe el doble de daño por ataques de ese tipo (x2).</li>
-            <li>Un ataque es poco eficaz contra el objetivo, y este recibe la mitad del daño por ataques de ese tipo (x1/2).</li>
-            <li>Un pokemon no es afectado por el ataque, y no recibe daño por ataques de ese tipo (x0).</li>
+            <li>Un ataque es supereficaz contra el objetivo, y este recibe el <mark class="celda_verde">doble</mark> de daño por ataques de ese tipo (x2).</li>
+            <li>Un ataque es poco eficaz contra el objetivo, y este recibe la <mark class="celda_roja">mitad</mark> del daño por ataques de ese tipo (x1/2).</li>
+            <li>Un pokemon no es afectado por el ataque, y <mark class="celda_gris">no recibe</mark> daño por ataques de ese tipo (x0).</li>
         </ol>
         </p>
         <br>
-        <p>A continuación encontrareis una tabla indicando lo que sucede cuano un pokemon es atacado por<br>
+        <p>A continuación encontrareis una tabla indicando lo que sucede cuando un pokemon es atacado por<br>
         un ataque del tipo indicado.</p>
         
         <table>
             <caption>
                 -Efectividad de tipos-<br>
-                   Tipo del pokemon
+                   Tipo del pokemon defensor 
+                            (1ª Fila)
+                        Tipo del ataque 
+                            (1ªcolumna)
             </caption>
-            <caption>Tipo del ataque</caption>
             <thead>
                 <tr>
                     <th>Tipo</th>
-                    <th>Normal</th>
-                    <th>Lucha</th>
-                    <th>Volador</th>
-                    <th>Veneno</th>
-                    <th>Tierra</th>
-                    <th>Roca</th>
-                    <th>Bicho</th>
-                    <th>Fantasma</th>
-                    <th>Fuego</th>
-                    <th>Agua</th>
-                    <th>Planta</th>
-                    <th>Eléctrico</th>
-                    <th>Psíquico</th>
-                    <th>Hielo</th>
-                    <th>Dragón</th>
+                    <th class="texto_normal">Normal</th>
+                    <th class="texto_lucha">Lucha</th>
+                    <th class="texto_">Volador</th>
+                    <th class="texto_veneno">Veneno</th>
+                    <th class="texto_tierra">Tierra</th>
+                    <th class="texto_roca">Roca</th>
+                    <th class="texto_bicho">Bicho</th>
+                    <th class="texto_fantasma">Fantasma</th>
+                    <th class="texto_fuego">Fuego</th>
+                    <th class="texto_agua">Agua</th>
+                    <th class="texto_planta">Planta</th>
+                    <th class="texto_electrico">Eléctrico</th>
+                    <th class="texto_psiquico">Psíquico</th>
+                    <th class="texto_hielo">Hielo</th>
+                    <th class="texto_dragon">Dragón</th>
                 </tr>
             </thead>
             <tbody>
                 <tr>
-                    <th>Normal</th>
+                    <th class="texto_normal">Normal</th>
                     <td>x1</td>
                     <td>x1</td>
                     <td>x1</td>
                     <td>x1</td>
                     <td>x1</td>
-                    <td>x1/2</td>
+                    <td class="celda_roja">x1/2</td>
                     <td>x1</td>
-                    <td>x0</td>
+                    <td class="celda_gris">x0</td>
                     <td>x1</td>
-                    <td>x1</td>
-                    <td>x1</td>
-                    <td>x1</td>
-                    <td>x1</td>
-                    <td>x1</td>
-                    <td>x1</td>
-                </tr>
-                <tr>
-                    <th>Lucha</th>
-                    <td>x2</td>
-                    <td>x1</td>
-                    <td>x1/2</td>
-                    <td>x1/2</td>
-                    <td>x1</td>
-                    <td>x2</td>
-                    <td>x1/2</td>
-                    <td>x0</td>
-                    <td>x1</td>
-                    <td>x1</td>
-                    <td>x1</td>
-                    <td>x1</td>
-                    <td>x1/2</td>
-                    <td>x2</td>
-                    <td>x1</td>
-                </tr>
-                <tr>
-                    <th>Volador</th>
-                    <td>x1</td>
-                    <td>x2</td>
-                    <td>x1</td>
-                    <td>x1</td>
-                    <td>x1</td>
-                    <td>x1/2</td>
-                    <td>x2</td>
-                    <td>x1</td>
-                    <td>x1</td>
-                    <td>x1</td>
-                    <td>x2</td>
-                    <td>x1/2</td>
-                    <td>x1</td>
-                    <td>x1</td>
-                    <td>x1</td>
-                </tr>
-                <tr>
-                    <th>Veneno</th>
-                    <td>x1</td>
-                    <td>x1</td>
-                    <td>x1</td>
-                    <td>x1/2</td>
-                    <td>x1/2</td>
-                    <td>x1/2</td>
-                    <td>x2</td>
-                    <td>x1/2</td>
-                    <td>x1</td>
-                    <td>x1</td>
-                    <td>x2</td>
-                    <td>x1</td>
-                    <td>x1</td>
-                    <td>x1</td>
-                    <td>x1</td>
-                </tr>
-                <tr>
-                    <th>Tierra</th>
-                    <td>x1</td>
-                    <td>x1</td>
-                    <td>x0</td>
-                    <td>x2</td>
-                    <td>x1</td>
-                    <td>x2</td>
-                    <td>x1/2</td>
-                    <td>x1</td>
-                    <td>x2</td>
-                    <td>x1</td>
-                    <td>x1/2</td>
-                    <td>x2</td>
-                    <td>x1</td>
-                    <td>x1</td>
-                    <td>x1</td>
-                </tr>
-                <tr>
-                    <th>Roca</th>
-                    <td>x1</td>
-                    <td>x1/2</td>
-                    <td>x2</td>
-                    <td>x1</td>
-                    <td>x1/2</td>
-                    <td>x1</td>
-                    <td>x2</td>
-                    <td>x1</td>
-                    <td>x2</td>
                     <td>x1</td>
                     <td>x1</td>
                     <td>x1</td>
@@ -161,151 +74,241 @@
                     <td>x1</td>
                 </tr>
                 <tr>
-                    <th>Bicho</th>
+                    <th class="texto_lucha">Lucha</th>
+                    <td class="celda_verde">x2</td>
                     <td>x1</td>
-                    <td>x1/2</td>
-                    <td>x1/2</td>
-                    <td>x2</td>
-                    <td>x1/2</td>
-                    <td>x1/2</td>
+                    <td class="celda_roja">x1/2</td>
+                    <td class="celda_roja">x1/2</td>
+                    <td>x1</td>
+                    <td class="celda_verde">x2</td>
+                    <td class="celda_roja">x1/2</td>
+                    <td class="celda_gris">x0</td>
                     <td>x1</td>
                     <td>x1</td>
-                    <td>x1/2</td>
                     <td>x1</td>
-                    <td>x2</td>
                     <td>x1</td>
-                    <td>x2</td>
+                    <td class="celda_roja">x1/2</td>
+                    <td class="celda_verde">x2</td>
+                    <td>x1</td>
+                </tr>
+                <tr>
+                    <th class="texto_">Volador</th>
+                    <td>x1</td>
+                    <td class="celda_verde">x2</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td class="celda_roja">x1/2</td>
+                    <td class="celda_verde">x2</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td class="celda_verde">x2</td>
+                    <td class="celda_roja">x1/2</td>
+                    <td>x1</td>
                     <td>x1</td>
                     <td>x1</td>
                 </tr>
                 <tr>
-                    <th>Fantasma</th>
-                    <td>x0</td>
+                    <th class="texto_veneno">Veneno</th>
                     <td>x1</td>
                     <td>x1</td>
                     <td>x1</td>
+                    <td class="celda_roja">x1/2</td>
+                    <td class="celda_roja">x1/2</td>
+                    <td class="celda_roja">x1/2</td>
+                    <td class="celda_verde">x2</td>
+                    <td class="celda_roja">x1/2</td>
                     <td>x1</td>
                     <td>x1</td>
-                    <td>x1</td>
-                    <td>x2</td>
-                    <td>x1</td>
+                    <td class="celda_verde">x2</td>
                     <td>x1</td>
                     <td>x1</td>
-                    <td>x1</td>
-                    <td>x2</td>
                     <td>x1</td>
                     <td>x1</td>
                 </tr>
                 <tr>
-                    <th>Fuego</th>
+                    <th class="texto_tierra">Tierra</th>
                     <td>x1</td>
                     <td>x1</td>
+                    <td class="celda_gris">x0</td>
+                    <td class="celda_verde">x2</td>
                     <td>x1</td>
+                    <td class="celda_verde">x2</td>
+                    <td class="celda_roja">x1/2</td>
                     <td>x1</td>
+                    <td class="celda_verde">x2</td>
                     <td>x1</td>
-                    <td>x1/2</td>
-                    <td>x2</td>
+                    <td class="celda_roja">x1/2</td>
+                    <td class="celda_verde">x2</td>
                     <td>x1</td>
-                    <td>x1/2</td>
-                    <td>x1/2</td>
-                    <td>x2</td>
-                    <td>x1</td>
-                    <td>x1</td>
-                    <td>x2</td>
-                    <td>x1/2</td>
-                </tr>
-                <tr>
-                    <th>Agua</th>
-                    <td>x1</td>
-                    <td>x1</td>
-                    <td>x1</td>
-                    <td>x1</td>
-                    <td>x2</td>
-                    <td>x2</td>
-                    <td>x1</td>
-                    <td>x1</td>
-                    <td>x2</td>
-                    <td>x1/2</td>
-                    <td>x1/2</td>
-                    <td>x1</td>
-                    <td>x1</td>
-                    <td>x1</td>
-                    <td>x1/2</td>
-                </tr>
-                <tr>
-                    <th>Planta</th>
-                    <td>x1</td>
-                    <td>x1</td>
-                    <td>x1/2</td>
-                    <td>x1/2</td>
-                    <td>x2</td>
-                    <td>x2</td>
-                    <td>x1/2</td>
-                    <td>x1</td>
-                    <td>x1/2</td>
-                    <td>x2</td>
-                    <td>x1/2</td>
-                    <td>x1</td>
-                    <td>x1</td>
-                    <td>x1</td>
-                    <td>x1/2</td>
-                </tr>
-                <tr>
-                    <th>Psíquico</th>
-                    <td>x1</td>
-                    <td>x2</td>
-                    <td>x1</td>
-                    <td>x2</td>
-                    <td>x1</td>
-                    <td>x1</td>
-                    <td>x1</td>
-                    <td>x1</td>
-                    <td>x1</td>
-                    <td>x1</td>
-                    <td>x1</td>
-                    <td>x1</td>
-                    <td>x1/2</td>
                     <td>x1</td>
                     <td>x1</td>
                 </tr>
                 <tr>
-                    <th>Eléctrico</th>
+                    <th class="texto_roca">Roca</th>
+                    <td>x1</td>
+                    <td class="celda_roja">x1/2</td>
+                    <td class="celda_verde">x2</td>
+                    <td>x1</td>
+                    <td class="celda_roja">x1/2</td>
+                    <td>x1</td>
+                    <td class="celda_verde">x2</td>
+                    <td>x1</td>
+                    <td class="celda_verde">x2</td>
                     <td>x1</td>
                     <td>x1</td>
-                    <td>x2</td>
-                    <td>x1</td>
-                    <td>x0</td>
                     <td>x1</td>
                     <td>x1</td>
                     <td>x1</td>
                     <td>x1</td>
-                    <td>x2</td>
-                    <td>x1/2</td>
-                    <td>x1/2</td>
-                    <td>x1</td>
-                    <td>x1</td>
-                    <td>x1/2</td>
                 </tr>
                 <tr>
-                    <th>Hielo</th>
+                    <th class="texto_bicho">Bicho</th>
+                    <td>x1</td>
+                    <td class="celda_roja">x1/2</td>
+                    <td class="celda_roja">x1/2</td>
+                    <td class="celda_verde">x2</td>
+                    <td class="celda_roja">x1/2</td>
+                    <td class="celda_roja">x1/2</td>
                     <td>x1</td>
                     <td>x1</td>
-                    <td>x2</td>
+                    <td class="celda_roja">x1/2</td>
                     <td>x1</td>
-                    <td>x2</td>
-                    <td>x1/2</td>
+                    <td class="celda_verde">x2</td>
                     <td>x1</td>
-                    <td>x1</td>
-                    <td>x1/2</td>
-                    <td>x1/2</td>
-                    <td>x2</td>
+                    <td class="celda_verde">x2</td>
                     <td>x1</td>
                     <td>x1</td>
-                    <td>x1/2</td>
-                    <td>x2</td>
                 </tr>
                 <tr>
-                    <th>Dragón</th>
+                    <th class="texto_fantasma">Fantasma</th>
+                    <td class="celda_gris">x0</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td class="celda_verde">x2</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td class="celda_gris">x0</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                </tr>
+                <tr>
+                    <th class="texto_fuego">Fuego</th>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td class="celda_roja">x1/2</td>
+                    <td class="celda_verde">x2</td>
+                    <td>x1</td>
+                    <td class="celda_roja">x1/2</td>
+                    <td class="celda_roja">x1/2</td>
+                    <td class="celda_verde">x2</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td class="celda_verde">x2</td>
+                    <td class="celda_roja">x1/2</td>
+                </tr>
+                <tr>
+                    <th class="texto_agua">Agua</th>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td class="celda_verde">x2</td>
+                    <td class="celda_verde">x2</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td class="celda_verde">x2</td>
+                    <td class="celda_roja">x1/2</td>
+                    <td class="celda_roja">x1/2</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td class="celda_roja">x1/2</td>
+                </tr>
+                <tr>
+                    <th class="texto_planta">Planta</th>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td class="celda_roja">x1/2</td>
+                    <td class="celda_roja">x1/2</td>
+                    <td class="celda_verde">x2</td>
+                    <td class="celda_verde">x2</td>
+                    <td class="celda_roja">x1/2</td>
+                    <td>x1</td>
+                    <td class="celda_roja">x1/2</td>
+                    <td class="celda_verde">x2</td>
+                    <td class="celda_roja">x1/2</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td class="celda_roja">x1/2</td>
+                </tr>
+                <tr>
+                    <th class="texto_psiquico">Psíquico</th>
+                    <td>x1</td>
+                    <td class="celda_verde">x2</td>
+                    <td>x1</td>
+                    <td class="celda_verde">x2</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td class="celda_roja">x1/2</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                </tr>
+                <tr>
+                    <th class="texto_electrico">Eléctrico</th>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td class="celda_verde">x2</td>
+                    <td>x1</td>
+                    <td class="celda_gris">x0</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td class="celda_verde">x2</td>
+                    <td class="celda_roja">x1/2</td>
+                    <td class="celda_roja">x1/2</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td class="celda_roja">x1/2</td>
+                </tr>
+                <tr>
+                    <th class="texto_hielo">Hielo</th>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td class="celda_verde">x2</td>
+                    <td>x1</td>
+                    <td class="celda_verde">x2</td>
+                    <td class="celda_roja">x1/2</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td class="celda_roja">x1/2</td>
+                    <td class="celda_roja">x1/2</td>
+                    <td class="celda_verde">x2</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td class="celda_roja">x1/2</td>
+                    <td class="celda_verde">x2</td>
+                </tr>
+                <tr>
+                    <th class="texto_dragon">Dragón</th>
                     <td>x1</td>
                     <td>x1</td>
                     <td>x1</td>
@@ -320,7 +323,7 @@
                     <td>x1</td>
                     <td>x1</td>
                     <td>x1</td>
-                    <td>x2</td>
+                    <td class="celda_verde">x2</td>
                 </tr>
             </tbody>
         </table>
