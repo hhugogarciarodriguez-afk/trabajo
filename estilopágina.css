@@ -1,16 +1,19 @@
 html {
-    background-color: ghostwhite;
+    background-color: lightgray;
     font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+      text-align: center;
 }
 
 h1 {
     text-shadow: 1px 1px 0 navy;
     font-display: block;
+      text-align: center;
 }
 
 h3 {
     text-decoration: underline;
     text-shadow: 0.5px 0.5px 0 black;
+        text-align: center;
 }
 
  strong:nth-of-type(1) {
@@ -73,146 +76,105 @@ h3 {
         color: navy
 }
 
- a,li {
+p {
+  text-align: center;
+  text-shadow: 0.1px 0.1px;         
+}
+
+a,li {
     text-decoration: none;
     color: black;
-    text-indent: 50px;
+    text-align: center;
     list-style-type: none;
- }
+    
+    
+}
 
-   a:hover {
+a:hover {
         text-decoration: underline;
         color: blue;
-    }
+        
+}
 
-table,th,td {
+table,th {
     border: 1px solid black;
     border-collapse: collapse;
     padding: 10px;   
     text-align: center;
-       
-       thead,th {
-       th:nth-child(2) {
-        color: darkgray;    
-       }
-
-        th:nth-of-type(3) {
-        color: brown;
-        }
-    
-       th:nth-of-type(4) {
-        color: cornflowerblue;
-       }
-
-        th:nth-of-type(5) {
-        color: purple;
-        }
-
-       th:nth-of-type(6) {
-        color: goldenrod;
-       }
-
-       th:nth-of-type(7) {
-        color: burlywood;
-        }
-
-        th:nth-of-type(8) {
-        color: rgb(149, 216, 48);
-        }
-
-        th:nth-of-type(9) {
-        color: darkorchid;
-        }
-
-        th:nth-of-type(10) {
-        color: red;
-        }
-
-        th:nth-of-type(11) {
-        color: blue;
-        }
-
-        th:nth-of-type(12) {
-        color: green;
-        }
-
-        th:nth-of-type(13) {
-        color: rgba(255, 230, 0, 0.767);
-        }
-    
-        th:nth-of-type(14) {
-        color: palevioletred;
-        }
-
-        th:nth-of-type(15) {
-        color: cyan;
-        }
-
-        th:nth-of-type(16) {
-        color: navy;
-       }
-       }
-
-       tbody,th {
-       th:nth-of-type(1) {
-        color: darkgray;    
-       }
-
-       th:nth-of-type(2) {
-        color: brown;
-       }
-    
-       th:nth-of-type(3) {
-        color: cornflowerblue;
-       }
-
-       th:nth-of-type(4) {
-        color: purple;
-       }
-
-       th:nth-of-type(5) {
-        color: goldenrod;
-       }
-
-       th:nth-of-type(6) {
-        color: burlywood;
-       }
-
-       th:nth-of-type(7) {
-        color: rgb(149, 216, 48);
-       }
-
-       th:nth-of-type(8) {
-        color: darkorchid;
-       }
-
-       th:nth-of-type(9) {
-        color: red;
-       }
-
-       th:nth-of-type(10) {
-        color: blue;
-       }
-
-       th:nth-of-type(11) {
-        color: green;
-       }
-
-       th:nth-of-type(12) {
-        color: rgba(255, 230, 0, 0.767);
-       }
-    
-       th:nth-of-type(13) {
-        color: palevioletred;
-       }
-
-       th:nth-of-type(14) {
-        color: cyan;
-       }
-
-       th:nth-of-type(15) {
-        color: navy;
-       }
-       }
+    margin-left: auto;
+    margin-right: auto;
 }
 
+ .celda_verde {
+   background-color: greenyellow;
+}
+
+ .celda_roja {
+          background-color: red;
+}
+ .celda_gris {
+          background-color: grey;
+}
+
+ .texto_normal{
+        color: darkgray;
+ }
+
+ 
+ .texto_lucha{
+        color: brown;
+ }
+
+ 
+ .texto_volador{
+        color:cornflowerblue;;
+ }
+
+   .texto_veneno{
+        color: purple;
+ }      
+
+    .texto_tierra{
+        color: goldenrod;
+ }      
+
+    .texto_roca{
+        color:  burlywood;
+ }      
+   
+    .texto_bicho{
+        color: rgb(149, 216, 48);
+ }      
+
+    .texto_fantasma{
+        color: darkorchid;
+ }      
+
+    .texto_fuego{
+        color: red;
+ }      
+
+    .texto_agua{
+        color: blue;
+ }      
+
+    .texto_planta{
+        color: green;
+ }
+ 
+    .texto_electrico{
+        color: rgba(255, 230, 0, 0.767);
+ }      
+
+    .texto_psiquico{
+        color: palevioletred;
+ }    
+
+     .texto_hielo{
+        color: cyan;
+ }
+
+     .texto_dragon{
+        color: navy
+ }
+   
