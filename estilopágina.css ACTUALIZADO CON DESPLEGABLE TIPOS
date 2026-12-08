@@ -1,0 +1,241 @@
+html {
+    background-color: lightgray;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+      text-align: center;
+}
+
+h1 {
+    text-shadow: 1px 1px 0 navy;
+    font-display: block;
+      text-align: center;
+}
+
+h3 {
+    text-decoration: underline;
+    text-shadow: 0.5px 0.5px 0 black;
+        text-align: center;
+}
+
+ strong:nth-of-type(1) {
+        color: darkgray;    
+}
+
+ strong:nth-of-type(2) {
+        color: brown
+}
+    
+ strong:nth-of-type(3) {
+        color: cornflowerblue
+}
+
+  strong:nth-of-type(4) {
+        color: purple
+}
+
+ strong:nth-of-type(5) {
+        color: goldenrod
+}
+
+ strong:nth-of-type(6) {
+        color: burlywood
+}
+
+ strong:nth-of-type(7) {
+        color: rgb(149, 216, 48)
+}
+
+ strong:nth-of-type(8) {
+        color: darkorchid
+}
+
+ strong:nth-of-type(9) {
+        color: red
+}
+
+ strong:nth-of-type(10) {
+        color: blue
+}
+
+ strong:nth-of-type(11) {
+        color: green
+}
+
+ strong:nth-of-type(12) {
+        color: rgba(255, 230, 0, 0.767)
+}
+    
+ strong:nth-of-type(13) {
+        color: palevioletred
+}
+
+ strong:nth-of-type(14) {
+        color: cyan
+}
+
+ strong:nth-of-type(15) {
+        color: navy
+}
+
+p {
+  text-align: center;
+  text-shadow: 0.1px 0.1px;         
+}
+
+a,li {
+    text-decoration: none;
+    color: black;
+    text-align: center;
+    list-style-type: none;
+    
+    
+}
+
+a:hover {
+        text-decoration: underline;
+        color: blue;
+        
+}
+
+table,th {
+    border: 1px solid black;
+    border-collapse: collapse;
+    padding: 10px;   
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+ .celda_verde {
+   background-color: greenyellow;
+}
+
+ .celda_roja {
+          background-color: red;
+}
+ .celda_gris {
+          background-color: grey;
+}
+
+ .texto_normal{
+        color: darkgray;
+ }
+
+ 
+ .texto_lucha{
+        color: brown;
+ }
+
+ 
+ .texto_volador{
+        color:cornflowerblue;
+ }
+
+   .texto_veneno{
+        color: purple;
+ }      
+
+    .texto_tierra{
+        color: goldenrod;
+ }      
+
+    .texto_roca{
+        color:  burlywood;
+ }      
+   
+    .texto_bicho{
+        color: rgb(149, 216, 48);
+ }      
+
+    .texto_fantasma{
+        color: darkorchid;
+ }      
+
+    .texto_fuego{
+        color: red;
+ }      
+
+    .texto_agua{
+        color: blue;
+ }      
+
+    .texto_planta{
+        color: green;
+ }
+ 
+    .texto_electrico{
+        color: rgba(255, 230, 0, 0.767);
+ }      
+
+    .texto_psiquico{
+        color: palevioletred;
+ }    
+
+     .texto_hielo{
+        color: cyan;
+ }
+
+     .texto_dragon{
+        color: navy
+ }
+   body {
+  font-family: Verdana, sans-serif;
+  background: #eef2f7;
+  color: #18213a;
+  max-width: 420px;
+  margin: 0 auto;
+  padding: 24px 16px;
+}
+
+summary {
+  cursor: pointer;
+  padding: 12px 16px;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+/* Botón principal */
+.menu > summary {
+  background: #d62839;
+  color: white;
+}
+
+/* Botón de cada tipo */
+.tipo {
+  margin-top: 6px;
+}
+
+.tipo > summary {
+  color: #111;
+}
+
+/* Lista de Pokémon */
+ul {
+  background: white;
+  margin: 4px 0 0;
+  padding: 10px 16px 10px 36px;
+  border-radius: 8px;
+  line-height: 1.8;
+}
+
+/* Colores de los tipos */
+.normal > summary { background: #c6c6a7; }
+.fuego > summary { background: #f5a05a; }
+.agua > summary { background: #8fb2f5; }
+.planta > summary { background: #98d478; }
+.electrico > summary { background: #f9dc5c; }
+.hielo > summary { background: #b4e2e2; }
+.lucha > summary { background: #e0726b; }
+.veneno > summary { background: #c883c7; }
+.tierra > summary { background: #e5c883; }
+.volador > summary { background: #c3b1f5; }
+.psiquico > summary { background: #fa8fb0; }
+.bicho > summary { background: #c2d13f; }
+.roca > summary { background: #cdb65a; }
+.fantasma > summary { background: #a28cc4; }
+.dragon > summary { background: #a27dfa; }
+.acero > summary { background: #c4c4da; }
+.hada > summary { background: #f4bdc9; }
+
+   
+   
+   
