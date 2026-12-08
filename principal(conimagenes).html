@@ -1,0 +1,987 @@
+<!DOCTYPE html>
+<html lang="es-ES">
+    <head>
+        <title>Proyecto Adrián Alberto y Hugo</title>
+        <meta charset="utf-8">
+        <link rel="stylesheet" type="text/css" href="estilopágina.css">
+    </head>
+    <body>
+        <h1>1ª Generación de Pokemon</h1>
+        <p>Esta página es una microguía de mecanicas y de los pokemons de la 1ª Generación, recogiendo los juegos de Pokemon Rojo, Azul y Amarillo, de lanzamiento internacional</p>
+        <h2>Mecanicas</h2>
+        <h3>Tipos de los pokemon y ataques</h3>
+        <p>Cada pokemon y ataque tiene unos tipos asociados a estos, habiendo un total de 15: <strong>normal</strong>, <strong>lucha</strong>, <strong>volador</strong>,<br>
+        <strong>veneno</strong>, <strong>tierra</strong>, <strong>roca</strong>, <strong>bicho</strong>, <strong>fantasma</strong>, <strong>fuego</strong>, <strong>agua</strong> ,<strong>planta</strong>, <strong>eléctrico</strong>, <strong>psíquico</strong>, <strong>hielo</strong> o <strong>dragón</strong>. <br>
+       
+        Cada tipo tiene una serie de ventajas contra otros, donde ataques de un tipo específico causarán<br>
+        más o menos daño a un pokemon dependiendo de su tipo, a esto se le llama eficacia, y conlleva a 4 situaciones:<br>
+        <ol>
+            <li>Un ataque es neutro contra el objetivo (x1).</li>
+            <li>Un ataque es supereficaz contra el objetivo, y este recibe el <mark class="celda_verde">doble</mark> de daño por ataques de ese tipo (x2).</li>
+            <li>Un ataque es poco eficaz contra el objetivo, y este recibe la <mark class="celda_roja">mitad</mark> del daño por ataques de ese tipo (x1/2).</li>
+            <li>Un pokemon no es afectado por el ataque, y <mark class="celda_gris">no recibe</mark> daño por ataques de ese tipo (x0).</li>
+        </ol>
+        </p>
+        <br>
+        <p>A continuación encontrareis una tabla indicando lo que sucede cuando un pokemon es atacado por<br>
+        un ataque del tipo indicado.</p>
+        
+        <table>
+            <caption>
+                -Efectividad de tipos-<br>
+                   Tipo del pokemon defensor 
+                            (1ª Fila)
+                        Tipo del ataque 
+                            (1ªcolumna)
+            </caption>
+            <thead>
+                <tr>
+                    <th>Tipo</th>
+                    <th class="texto_normal">Normal</th>
+                    <th class="texto_lucha">Lucha</th>
+                    <th class="texto_">Volador</th>
+                    <th class="texto_veneno">Veneno</th>
+                    <th class="texto_tierra">Tierra</th>
+                    <th class="texto_roca">Roca</th>
+                    <th class="texto_bicho">Bicho</th>
+                    <th class="texto_fantasma">Fantasma</th>
+                    <th class="texto_fuego">Fuego</th>
+                    <th class="texto_agua">Agua</th>
+                    <th class="texto_planta">Planta</th>
+                    <th class="texto_electrico">Eléctrico</th>
+                    <th class="texto_psiquico">Psíquico</th>
+                    <th class="texto_hielo">Hielo</th>
+                    <th class="texto_dragon">Dragón</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <th class="texto_normal">Normal</th>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td class="celda_roja">x1/2</td>
+                    <td>x1</td>
+                    <td class="celda_gris">x0</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                </tr>
+                <tr>
+                    <th class="texto_lucha">Lucha</th>
+                    <td class="celda_verde">x2</td>
+                    <td>x1</td>
+                    <td class="celda_roja">x1/2</td>
+                    <td class="celda_roja">x1/2</td>
+                    <td>x1</td>
+                    <td class="celda_verde">x2</td>
+                    <td class="celda_roja">x1/2</td>
+                    <td class="celda_gris">x0</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td class="celda_roja">x1/2</td>
+                    <td class="celda_verde">x2</td>
+                    <td>x1</td>
+                </tr>
+                <tr>
+                    <th class="texto_">Volador</th>
+                    <td>x1</td>
+                    <td class="celda_verde">x2</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td class="celda_roja">x1/2</td>
+                    <td class="celda_verde">x2</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td class="celda_verde">x2</td>
+                    <td class="celda_roja">x1/2</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                </tr>
+                <tr>
+                    <th class="texto_veneno">Veneno</th>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td class="celda_roja">x1/2</td>
+                    <td class="celda_roja">x1/2</td>
+                    <td class="celda_roja">x1/2</td>
+                    <td class="celda_verde">x2</td>
+                    <td class="celda_roja">x1/2</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td class="celda_verde">x2</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                </tr>
+                <tr>
+                    <th class="texto_tierra">Tierra</th>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td class="celda_gris">x0</td>
+                    <td class="celda_verde">x2</td>
+                    <td>x1</td>
+                    <td class="celda_verde">x2</td>
+                    <td class="celda_roja">x1/2</td>
+                    <td>x1</td>
+                    <td class="celda_verde">x2</td>
+                    <td>x1</td>
+                    <td class="celda_roja">x1/2</td>
+                    <td class="celda_verde">x2</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                </tr>
+                <tr>
+                    <th class="texto_roca">Roca</th>
+                    <td>x1</td>
+                    <td class="celda_roja">x1/2</td>
+                    <td class="celda_verde">x2</td>
+                    <td>x1</td>
+                    <td class="celda_roja">x1/2</td>
+                    <td>x1</td>
+                    <td class="celda_verde">x2</td>
+                    <td>x1</td>
+                    <td class="celda_verde">x2</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                </tr>
+                <tr>
+                    <th class="texto_bicho">Bicho</th>
+                    <td>x1</td>
+                    <td class="celda_roja">x1/2</td>
+                    <td class="celda_roja">x1/2</td>
+                    <td class="celda_verde">x2</td>
+                    <td class="celda_roja">x1/2</td>
+                    <td class="celda_roja">x1/2</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td class="celda_roja">x1/2</td>
+                    <td>x1</td>
+                    <td class="celda_verde">x2</td>
+                    <td>x1</td>
+                    <td class="celda_verde">x2</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                </tr>
+                <tr>
+                    <th class="texto_fantasma">Fantasma</th>
+                    <td class="celda_gris">x0</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td class="celda_verde">x2</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td class="celda_gris">x0</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                </tr>
+                <tr>
+                    <th class="texto_fuego">Fuego</th>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td class="celda_roja">x1/2</td>
+                    <td class="celda_verde">x2</td>
+                    <td>x1</td>
+                    <td class="celda_roja">x1/2</td>
+                    <td class="celda_roja">x1/2</td>
+                    <td class="celda_verde">x2</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td class="celda_verde">x2</td>
+                    <td class="celda_roja">x1/2</td>
+                </tr>
+                <tr>
+                    <th class="texto_agua">Agua</th>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td class="celda_verde">x2</td>
+                    <td class="celda_verde">x2</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td class="celda_verde">x2</td>
+                    <td class="celda_roja">x1/2</td>
+                    <td class="celda_roja">x1/2</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td class="celda_roja">x1/2</td>
+                </tr>
+                <tr>
+                    <th class="texto_planta">Planta</th>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td class="celda_roja">x1/2</td>
+                    <td class="celda_roja">x1/2</td>
+                    <td class="celda_verde">x2</td>
+                    <td class="celda_verde">x2</td>
+                    <td class="celda_roja">x1/2</td>
+                    <td>x1</td>
+                    <td class="celda_roja">x1/2</td>
+                    <td class="celda_verde">x2</td>
+                    <td class="celda_roja">x1/2</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td class="celda_roja">x1/2</td>
+                </tr>
+                <tr>
+                    <th class="texto_psiquico">Psíquico</th>
+                    <td>x1</td>
+                    <td class="celda_verde">x2</td>
+                    <td>x1</td>
+                    <td class="celda_verde">x2</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td class="celda_roja">x1/2</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                </tr>
+                <tr>
+                    <th class="texto_electrico">Eléctrico</th>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td class="celda_verde">x2</td>
+                    <td>x1</td>
+                    <td class="celda_gris">x0</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td class="celda_verde">x2</td>
+                    <td class="celda_roja">x1/2</td>
+                    <td class="celda_roja">x1/2</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td class="celda_roja">x1/2</td>
+                </tr>
+                <tr>
+                    <th class="texto_hielo">Hielo</th>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td class="celda_verde">x2</td>
+                    <td>x1</td>
+                    <td class="celda_verde">x2</td>
+                    <td class="celda_roja">x1/2</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td class="celda_roja">x1/2</td>
+                    <td class="celda_roja">x1/2</td>
+                    <td class="celda_verde">x2</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td class="celda_roja">x1/2</td>
+                    <td class="celda_verde">x2</td>
+                </tr>
+                <tr>
+                    <th class="texto_dragon">Dragón</th>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td class="celda_verde">x2</td>
+                </tr>
+            </tbody>
+        </table>
+        <h3>Combates de Pokemon Salvajes</h3>
+        <p>Cuando encuentres un pokemon y elijas la opción de combatir se mostraran los movimientos de tu pokemon<br>
+        los cuales distintos tipos como los pokemon aparte estar clasificados como movimientos físicos, especiales<br>
+        o de estado. En estos juegos la clasificación del movimientos depende del tipo.</p>
+       
+        <h3>Combates contra Entrenadores</h3>
+        <p>Aparte de combatir contra pokemon salvajes tambien combatiras contra otros entrenadores pokemon a lo largo del<br>
+        juego, de estos combates no se puede huir y ganaras algo de dinero al derrotar a tu oponente, aparte los pokemon<br>
+        de otros entrenadores no se pueden capturar.</p>
+       
+        <h3>Objetos</h3>
+        <p>A lo largo del juego iras obteniendo todo tipo de objetos que te permitiran desde atrapar nuevos pokemon curar a<br>
+        los tuyos o venderlos para ganar más dinero entre otros usos, algunos de estos tambien pueden utilizarse en los combates.<br>
+        Estos objetos se guardaran en tu bolsa, la cual en estos juegos tiene capacidad limitada.</p>
+       
+        <h3>Capturar Pokemon</h3>
+        <p>A lo largo del juegos hay zonas de hierba alta, cuevas y agua donde podras encontrarte con pokemon al moverte<br>
+        en esas zonas y una vez entres en combate con unos tendras la oportunidad de capturarlo lanzandole pokeballs<br>
+        desde la bolsa seleccionando el objeto y dandole a usar. El pokemon tendra cierta probabilidad de ser atrapado<br>
+        la cual puede ser modificada por la vida actual del pokemon y el tipo de pokeball que se utilice.</p>
+        
+        <h3>Cambiar de Pokemon</h3>
+        <p>Hay dos formas de cambiar de pokemon: Dentro y fuera de combate. Para cambiar en combate debes de<br>
+        seleccionar el apartado pokemon dentro del menu de combate y elegir a un pokemon que no este combatiendo<br>
+        y darle a la opción de cambiar, mientras que fuera de combate el pokemon que este de primero es el que saldra<br>
+        a combatir y para cambiarlo se selecciona al pokemon le das a la opción mover y los pones en el primer puesto.</p>
+       
+        <h3>Huir</h3>
+        <p>Para huir de un combate simplemente se debe de seleccionar la opción huir en el menu de combate y el juego<br>
+        decidira si el jugador puede huir o no segun la velocidad de su pokemon y la del oponente.</p>
+        <h2>Listado de Pokemon</h2>
+        <ul><p>Iniciales</p>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Bulbasaur_(Pok%C3%A9mon)">Bulbasur</a></li>
+            <img src="sprites/Sprite_front_bulbasaur.png" alt="Bulbasaur1">
+            <img src="sprites/Sprite_back_bulbasaur.png" alt="Bulbasaur2">
+            <img src="sprites/Sprite_frontY_bulbasaur.png" alt="Bulbasaur3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Ivysaur_(Pok%C3%A9mon)">Ivysaur</a></li>
+            <img src="sprites/Sprite_front_ivysaur.png" alt="Ivysaur1">
+            <img src="sprites/Sprite_back_ivysaur.png" alt="Ivysaur2">
+            <img src="sprites/Sprite_frontY_ivysaur.png" alt="Ivysaur3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Venusaur_(Pok%C3%A9mon)">Venusaur</a></li>
+            <img src="sprites/Sprite_front_venusaur.png" alt="Venusaur1">
+            <img src="sprites/Sprite_back_venusaur.png" alt="Venusaur2">
+            <img src="sprites/Sprite_frontY_venusaur.png" alt="Venusaur3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Charmander_(Pok%C3%A9mon)">Charmander</a></li>
+            <img src="sprites/Sprite_front_charmander.png" alt="Charmander1">
+            <img src="sprites/Sprite_back_charmander.png" alt="Charmander2">
+            <img src="sprites/Sprite_frontY_charmander.png" alt="Charmander3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Charmeleon_(Pok%C3%A9mon)">Charmeleon</a></li>
+            <img src="sprites/Sprite_front_charmeleon.png" alt="Charmeleon1">
+            <img src="sprites/Sprite_back_charmeleon.png" alt="Charmeleon2">
+            <img src="sprites/Sprite_frontY_charmeleon.png" alt="Charmeleon3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Charizard_(Pok%C3%A9mon)">Charizard</a></li>
+            <img src="sprites/Sprite_front_charizard.png" alt="Charizard1">
+            <img src="sprites/Sprite_back_charizard.png" alt="Charizard2">
+            <img src="sprites/Sprite_frontY_charizard.png" alt="Charizard3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Squirtle_(Pok%C3%A9mon)">Squirtle</a></li>
+            <img src="sprites/Sprite_front_squirtle.png" alt="Squirtle1">
+            <img src="sprites/Sprite_back_squirtle.png" alt="Squirtle2">
+            <img src="sprites/Sprite_frontY_squirtle.png" alt="Squirtle3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Wartortle_(Pok%C3%A9mon)">Wartortle</a></li>
+            <img src="sprites/Sprite_front_wartortle.png" alt="Wartortle1">
+            <img src="sprites/Sprite_back_wartortle.png" alt="Wartortle2">
+            <img src="sprites/Sprite_frontY_wartortle.png" alt="Wartortle3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Blastoise_(Pok%C3%A9mon)">Blastoise</a></li>
+            <img src="sprites/Sprite_front_blastoise.png" alt="Blastoise1">
+            <img src="sprites/Sprite_back_blastoise.png" alt="Blastoise2">
+            <img src="sprites/Sprite_frontY_blastoise.png" alt="Blastoise3">
+        </ul>
+        <ul><p>Insectos</p>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Caterpie_(Pok%C3%A9mon)">Caterpie</a></li>
+            <img src="sprites/Sprite_front_caterpie.png" alt="Caterpie1">
+            <img src="sprites/Sprite_back_caterpie.png" alt="Caterpie2">
+            <img src="sprites/Sprite_frontY_caterpie.png" alt="Caterpie3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Metapod_(Pok%C3%A9mon)">Metapod</a></li>
+            <img src="sprites/Sprite_front_metapod.png" alt="Metapod1">
+            <img src="sprites/Sprite_back_metapod.png" alt="Metapod2">
+            <img src="sprites/Sprite_frontY_metapod.png" alt="Metapod3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Butterfree_(Pok%C3%A9mon)">Butterfree</a></li>
+            <img src="sprites/Sprite_front_butterfree.png" alt="Butterfree1">
+            <img src="sprites/Sprite_back_butterfree.png" alt="Butterfree2">
+            <img src="sprites/Sprite_frontY_butterfree.png" alt="Butterfree3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Weedle_(Pok%C3%A9mon)">Weedle</a></li>
+            <img src="sprites/Sprite_front_weedle.png" alt="Weedle1">
+            <img src="sprites/Sprite_back_weedle.png" alt="Weedle2">
+            <img src="sprites/Sprite_frontY_weedle.png" alt="Weedle3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Kakuna_(Pok%C3%A9mon)">Kakuna</a></li>
+            <img src="sprites/Sprite_front_kakuna.png" alt="Kakuna1">
+            <img src="sprites/Sprite_back_kakuna.png" alt="Kakuna2">
+            <img src="sprites/Sprite_frontY_kakuna.png" alt="Kakuna3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)">Beedrill</a></li>
+            <img src="sprites/Sprite_front_beedrill.png" alt="Beedrill1">
+            <img src="sprites/Sprite_back_beedrill.png" alt="Beedrill2">
+            <img src="sprites/Sprite_frontY_beedrill.png" alt="Beedrill3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Paras_(Pok%C3%A9mon)">Paras</a></li>
+            <img src="sprites/Sprite_front_paras.png" alt="Paras1">
+            <img src="sprites/Sprite_back_paras.png" alt="Paras2">
+            <img src="sprites/Sprite_frontY_paras.png" alt="Paras3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Parasect_(Pok%C3%A9mon)">Parasect</a></li>
+            <img src="sprites/Sprite_front_parasect.png" alt="Parasect1">
+            <img src="sprites/Sprite_back_parasect.png" alt="Parasect2">
+            <img src="sprites/Sprite_frontY_parasect.png" alt="Parasect3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Venonat_(Pok%C3%A9mon)">Venonat</a></li>
+            <img src="sprites/Sprite_front_venonat.png" alt="Venonat1">
+            <img src="sprites/Sprite_back_venonat.png" alt="Venonat2">
+            <img src="sprites/Sprite_frontY_venonat.png" alt="Venonat3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Venomoth_(Pok%C3%A9mon)">Venomoth</a></li>
+            <img src="sprites/Sprite_front_venomoth.png" alt="Venomoth1">
+            <img src="sprites/Sprite_back_venomoth.png" alt="Venomoth2">
+            <img src="sprites/Sprite_frontY_venomoth.png" alt="Venomoth3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Scyther_(Pok%C3%A9mon)">Scyther</a></li>
+            <img src="sprites/Sprite_front_scyther.png" alt="Scyther1">
+            <img src="sprites/Sprite_back_scyther.png" alt="Scyther2">
+            <img src="sprites/Sprite_frontY_scyther.png" alt="Scyther3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Pinsir_(Pok%C3%A9mon)">Pinsir</a></li>
+            <img src="sprites/Sprite_front_pinsir.png" alt="Pinsir1">
+            <img src="sprites/Sprite_back_pinsir.png" alt="Pinsir2">
+            <img src="sprites/Sprite_frontY_pinsir.png" alt="Pinsir3">
+        </ul>
+        <ul><p>Aves</p>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)">Pidgey</a></li>
+            <img src="sprites/Sprite_front_pidgey.png" alt="Pidgey1">
+            <img src="sprites/Sprite_back_pidgey.png" alt="Pidgey2">
+            <img src="sprites/Sprite_frontY_pidgey.png" alt="Pidgey3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Pidgeotto_(Pok%C3%A9mon)">Pidgeotto</a></li>
+            <img src="sprites/Sprite_front_pidgeotto.png" alt="Pidgeotto1">
+            <img src="sprites/Sprite_back_pidgeotto.png" alt="Pidgeotto2">
+            <img src="sprites/Sprite_frontY_pidgeotto.png" alt="Pidgeotto3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Pidgeot_(Pok%C3%A9mon)">Pidgeot</a></li>
+            <img src="sprites/Sprite_front_pidgeot.png" alt="Pidgeot1">
+            <img src="sprites/Sprite_back_pidgeot.png" alt="Pidgeot2">
+            <img src="sprites/Sprite_frontY_pidgeot.png" alt="Pidgeot3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Spearow_(Pok%C3%A9mon)">Spearow</a></li>
+            <img src="sprites/Sprite_front_spearow.png" alt="Spearow1">
+            <img src="sprites/Sprite_back_spearow.png" alt="Spearow2">
+            <img src="sprites/Sprite_frontY_spearow.png" alt="Spearow3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Fearow_(Pok%C3%A9mon)">Fearow</a></li>
+            <img src="sprites/Sprite_front_fearow.png" alt="Fearow1">
+            <img src="sprites/Sprite_back_fearow.png" alt="Fearow2">
+            <img src="sprites/Sprite_frontY_fearow.png" alt="Fearow3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Farfetch%27d_(Pok%C3%A9mon)">Farfetch'd</a></li>
+            <img src="sprites/Sprite_front_farfetch'd.png" alt="Farfetch'd1">
+            <img src="sprites/Sprite_back_farfetch'd.png" alt="Farfetch'd2">
+            <img src="sprites/Sprite_frontY_farfetch'd.png" alt="Farfetch'd3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Doduo_(Pok%C3%A9mon)">Doduo</a></li>
+            <img src="sprites/Sprite_front_doduo.png" alt="Doduo1">
+            <img src="sprites/Sprite_back_doduo.png" alt="Doduo2">
+            <img src="sprites/Sprite_frontY_doduo.png" alt="Doduo3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Dodrio_(Pok%C3%A9mon)">Dodrio</a></li>
+            <img src="sprites/Sprite_front_dodrio.png" alt="Dodrio1">
+            <img src="sprites/Sprite_back_dodrio.png" alt="Dodrio2">
+            <img src="sprites/Sprite_frontY_dodrio.png" alt="Dodrio3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Zubat_(Pok%C3%A9mon)">Zubat</a></li>
+            <img src="sprites/Sprite_front_zubat.png" alt="Zubat1">
+            <img src="sprites/Sprite_back_zubat.png" alt="Zubat2">
+            <img src="sprites/Sprite_frontY_zubat.png" alt="Zubat3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Golbat_(Pok%C3%A9mon)">Golbat</a></li>
+            <img src="sprites/Sprite_front_golbat.png" alt="Golbat1">
+            <img src="sprites/Sprite_back_golbat.png" alt="Golbat2">
+            <img src="sprites/Sprite_frontY_golbat.png" alt="Golbat3">
+        </ul>
+        <ul><p>Humanoides</p>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Abra_(Pok%C3%A9mon)">Abra</a></li>
+            <img src="sprites/Sprite_front_abra.png" alt="Abra1">
+            <img src="sprites/Sprite_back_abra.png" alt="Abra2">
+            <img src="sprites/Sprite_frontY_abra.png" alt="Abra3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Kadabra_(Pok%C3%A9mon)">Kadabra</a></li>
+            <img src="sprites/Sprite_front_kadabra.png" alt="Kadabra1">
+            <img src="sprites/Sprite_back_kadabra.png" alt="Kadabra2">
+            <img src="sprites/Sprite_frontY_kadabra.png" alt="Kadabra3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Alakazam_(Pok%C3%A9mon)">Alakazam</a></li>
+            <img src="sprites/Sprite_front_alakazam.png" alt="Alakazam1">
+            <img src="sprites/Sprite_back_alakazam.png" alt="Alakazam2">
+            <img src="sprites/Sprite_frontY_alakazam.png" alt="Alakazam3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Machop_(Pok%C3%A9mon)">Machop</a></li>
+            <img src="sprites/Sprite_front_machop.png" alt="Machop1">
+            <img src="sprites/Sprite_back_machop.png" alt="Machop2">
+            <img src="sprites/Sprite_frontY_machop.png" alt="Machop3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Machoke_(Pok%C3%A9mon)">Machoke</a></li>
+            <img src="sprites/Sprite_front_machoke.png" alt="Machoke1">
+            <img src="sprites/Sprite_back_machoke.png" alt="Machoke2">
+            <img src="sprites/Sprite_frontY_machoke.png" alt="Machoke3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Machamp_(Pok%C3%A9mon)">Machamp</a></li>
+            <img src="sprites/Sprite_front_machamp.png" alt="Machamp1">
+            <img src="sprites/Sprite_back_machamp.png" alt="Machamp2">
+            <img src="sprites/Sprite_frontY_machamp.png" alt="Machamp3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Mr._Mime_(Pok%C3%A9mon)">Mr Mime</a></li>
+            <img src="sprites/Sprite_front_mrmime.png" alt="Mr Mime1">
+            <img src="sprites/Sprite_back_mrmime.png" alt="Mr Mime2">
+            <img src="sprites/Sprite_frontY_mrmime.png" alt="Mr Mime3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Drowzee_(Pok%C3%A9mon)">Drowzee</a></li>
+            <img src="sprites/Sprite_front_drowzee.png" alt="Drowzee1">
+            <img src="sprites/Sprite_back_drowzee.png" alt="Drowzee2">
+            <img src="sprites/Sprite_frontY_drowzee.png" alt="Drowzee3">            
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Hypno_(Pok%C3%A9mon)">Hypno</a></li>
+            <img src="sprites/Sprite_front_hypno.png" alt="Hypno1">
+            <img src="sprites/Sprite_back_hypno.png" alt="Hypno2">
+            <img src="sprites/Sprite_frontY_hypno.png" alt="Hypno3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Cubone_(Pok%C3%A9mon)">Cubone</a></li>
+            <img src="sprites/Sprite_front_cubone.png" alt="Cubone1">
+            <img src="sprites/Sprite_back_cubone.png" alt="Cubone2">
+            <img src="sprites/Sprite_frontY_cubone.png" alt="Cubone3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Marowak_(Pok%C3%A9mon)">Marowak</a></li>
+            <img src="sprites/Sprite_front_marowak.png" alt="Marowak1">
+            <img src="sprites/Sprite_back_marowak.png" alt="Marowak2">
+            <img src="sprites/Sprite_frontY_marowak.png" alt="Marowak3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Hitmonlee_(Pok%C3%A9mon)">Hitmonlee</a></li>
+            <img src="sprites/Sprite_front_hitmonlee.png" alt="Hitmonlee1">
+            <img src="sprites/Sprite_back_hitmonlee.png" alt="Hitmonlee2">
+            <img src="sprites/Sprite_frontY_hitmonlee.png" alt="Hitmonlee3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Hitmonchan_(Pok%C3%A9mon)">Hitmonchan</a></li>
+            <img src="sprites/Sprite_front_hitmonchan.png" alt="Hitmonchan1">
+            <img src="sprites/Sprite_back_hitmonchan.png" alt="Hitmonchan2">
+            <img src="sprites/Sprite_frontY_hitmonchan.png" alt="Hitmonchan3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Poliwhirl_(Pok%C3%A9mon)">Poliwhril</a></li>
+            <img src="sprites/Sprite_front_poliwhirl.png" alt="Poliwhirl1">
+            <img src="sprites/Sprite_back_poliwhirl.png" alt="Poliwhirl2">
+            <img src="sprites/Sprite_frontY_poliwhirl.png" alt="Poliwhirl3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Poliwrath_(Pok%C3%A9mon)">Poliwrath</a></li>
+            <img src="sprites/Sprite_front_poliwrath.png" alt="Poliwrath1">
+            <img src="sprites/Sprite_back_poliwrath.png" alt="Poliwrath2">
+            <img src="sprites/Sprite_frontY_poliwrath.png" alt="Poliwrath3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Jynx_(Pok%C3%A9mon)">Jynx</a></li>
+            <img src="sprites/Sprite_front_jynx.png" alt="Jynx1">
+            <img src="sprites/Sprite_back_jynx.png" alt="Jynx2">
+            <img src="sprites/Sprite_frontY_jynx.png" alt="Jynx3">
+            <img src="sprites/Sprite_backY_jynx.png" alt="Jynx4">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Electabuzz_(Pok%C3%A9mon)">Electabuzz</a></li>
+            <img src="sprites/Sprite_front_electabuzz.png" alt="Electabuzz1">
+            <img src="sprites/Sprite_back_electabuzz.png" alt="Electabuzz2">
+            <img src="sprites/Sprite_frontY_electabuzz.png" alt="Electabuzz3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Magmar_(Pok%C3%A9mon)">Magmar</a></li>
+            <img src="sprites/Sprite_front_magmar.png" alt="Magmar1">
+            <img src="sprites/Sprite_back_magmar.png" alt="Magmar2">
+            <img src="sprites/Sprite_frontY_magmar.png" alt="Magmar3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Snorlax_(Pok%C3%A9mon)">Snorlax</a></li>
+            <img src="sprites/Sprite_front_snorlax.png" alt="Snorlax1">
+            <img src="sprites/Sprite_back_snorlax.png" alt="Snorlax2">
+            <img src="sprites/Sprite_frontY_snorlax.png" alt="Snorlax3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Psyduck_(Pok%C3%A9mon)">Psyduck</a></li>
+            <img src="sprites/Sprite_front_psyduck.png" alt="Psyduck1">
+            <img src="sprites/Sprite_back_psyduck.png" alt="Psyduck2">
+            <img src="sprites/Sprite_frontY_psyduck.png" alt="Psyduck3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Golduck_(Pok%C3%A9mon)">Golduck</a></li>
+            <img src="sprites/Sprite_front_golduck.png" alt="Golduck1">
+            <img src="sprites/Sprite_back_golduck.png" alt="Golduck2">
+            <img src="sprites/Sprite_frontY_golduck.png" alt="Golduck3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Mankey_(Pok%C3%A9mon)">Mankey</a></li>
+            <img src="sprites/Sprite_front_mankey.png" alt="Mankey1">
+            <img src="sprites/Sprite_back_mankey.png" alt="Mankey2">
+            <img src="sprites/Sprite_frontY_mankey.png" alt="Mankey3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Primeape_(Pok%C3%A9mon)">Primeape</a></li>
+            <img src="sprites/Sprite_front_primeape.png" alt="Primeape1">
+            <img src="sprites/Sprite_back_primeape.png" alt="Primeape2">
+            <img src="sprites/Sprite_frontY_primeape.png" alt="Primeape3">
+        </ul>
+        <ul><p>No humandoides y no animales</p>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Jigglypuff_(Pok%C3%A9mon)">Jigglypuff</a></li>
+            <img src="sprites/Sprite_front_jigglypuff.png" alt="Jigglypuff1">
+            <img src="sprites/Sprite_back_jigglypuff.png" alt="Jigglypuff2">
+            <img src="sprites/Sprite_frontY_jigglypuff.png" alt="Jigglypuff3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Wigglytuff_(Pok%C3%A9mon)">Wigglytuff</a></li>
+            <img src="sprites/Sprite_front_wigglytuff.png" alt="Wigglytuff1">
+            <img src="sprites/Sprite_back_wigglytuff.png" alt="Wigglytuff2">
+            <img src="sprites/Sprite_frontY_wigglytuff.png" alt="Wigglytuff3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Oddish_(Pok%C3%A9mon)">Oddish</a></li>
+            <img src="sprites/Sprite_front_oddish.png" alt="Oddish1">
+            <img src="sprites/Sprite_back_oddish.png" alt="Oddish2">
+            <img src="sprites/Sprite_frontY_oddish.png" alt="Oddish3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Gloom_(Pok%C3%A9mon)">Gloom</a></li>
+            <img src="sprites/Sprite_front_gloom.png" alt="Gloom1">
+            <img src="sprites/Sprite_back_gloom.png" alt="Gloom2">
+            <img src="sprites/Sprite_frontY_gloom.png" alt="Gloom3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Vileplume_(Pok%C3%A9mon)">Vilemplume</a></li>
+            <img src="sprites/Sprite_front_vileplume.png" alt="Vileplume1">
+            <img src="sprites/Sprite_back_vileplume.png" alt="Vileplume2">
+            <img src="sprites/Sprite_frontY_vileplume.png" alt="Vileplume3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Bellsprout_(Pok%C3%A9mon)">Bellsprout</a></li>
+            <img src="sprites/Sprite_front_bellsprout.png" alt="Bellsprout1">
+            <img src="sprites/Sprite_back_bellsprout.png" alt="Bellsprout2">
+            <img src="sprites/Sprite_frontY_bellsprout.png" alt="Bellsprout3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Weepinbell_(Pok%C3%A9mon)">Weepinbell</a></li>
+            <img src="sprites/Sprite_front_weepinbell.png" alt="Weepinbell1">
+            <img src="sprites/Sprite_back_weepinbell.png" alt="Weepinbell2">
+            <img src="sprites/Sprite_frontY_weepinbell.png" alt="Weepinbell3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Victreebel_(Pok%C3%A9mon)">Victreebel</a></li>
+            <img src="sprites/Sprite_front_victreebel.png" alt="Victreebel1">
+            <img src="sprites/Sprite_back_victreebel.png" alt="Victreebel2">
+            <img src="sprites/Sprite_frontY_victreebel.png" alt="Victreebel3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Geodude_(Pok%C3%A9mon)">Geodude</a></li>
+            <img src="sprites/Sprite_front_geodude.png" alt="Geodude1">
+            <img src="sprites/Sprite_back_geodude.png" alt="Geodude2">
+            <img src="sprites/Sprite_frontY_geodude.png" alt="Geodude3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Graveler_(Pok%C3%A9mon)">Graveler</a></li>
+            <img src="sprites/Sprite_front_graveler.png" alt="Graveler1">
+            <img src="sprites/Sprite_back_graveler.png" alt="Graveler2">
+            <img src="sprites/Sprite_frontY_graveler.png" alt="Graveler3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Golem_(Pok%C3%A9mon)">Golem</a></li>
+            <img src="sprites/Sprite_front_golem.png" alt="Golem1">
+            <img src="sprites/Sprite_back_golem.png" alt="Golem2">
+            <img src="sprites/Sprite_frontY_golem.png" alt="Golem3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Magnemite_(Pok%C3%A9mon)">Magnemite</a></li>
+            <img src="sprites/Sprite_front_magnemite.png" alt="Magnemite1">
+            <img src="sprites/Sprite_back_magnemite.png" alt="Magnemite2">
+            <img src="sprites/Sprite_frontY_magnemite.png" alt="Magnemite3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Magneton_(Pok%C3%A9mon)">Magneton</a></li>
+            <img src="sprites/Sprite_front_magneton.png" alt="Magneton1">
+            <img src="sprites/Sprite_back_magneton.png" alt="Magneton2">
+            <img src="sprites/Sprite_frontY_magneton.png" alt="Magneton3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Grimer_(Pok%C3%A9mon)">Grimer</a></li>
+            <img src="sprites/Sprite_front_grimer.png" alt="Grimer1">
+            <img src="sprites/Sprite_back_grimer.png" alt="Grimer2">
+            <img src="sprites/Sprite_frontY_grimer.png" alt="Grimer3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Muk_(Pok%C3%A9mon)">Muk</a></li>
+            <img src="sprites/Sprite_front_muk.png" alt="Muk1">
+            <img src="sprites/Sprite_back_muk.png" alt="Muk2">
+            <img src="sprites/Sprite_frontY_muk.png" alt="Muk3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Gastly_(Pok%C3%A9mon)">Gastly</a></li>
+            <img src="sprites/Sprite_front_gastly.png" alt="Gastly1">
+            <img src="sprites/Sprite_back_gastly.png" alt="Gastly2">
+            <img src="sprites/Sprite_frontY_gastly.png" alt="Gastly3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Haunter_(Pok%C3%A9mon)">Haunter</a></li>
+            <img src="sprites/Sprite_front_haunter.png" alt="Haunter1">
+            <img src="sprites/Sprite_back_haunter.png" alt="Haunter2">
+            <img src="sprites/Sprite_frontY_haunter.png" alt="Haunter3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Gengar_(Pok%C3%A9mon)">Gengar</a></li>
+            <img src="sprites/Sprite_front_gengar.png" alt="Gengar1">
+            <img src="sprites/Sprite_back_gengar.png" alt="Gengar2">
+            <img src="sprites/Sprite_frontY_gengar.png" alt="Gengar3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Onix_(Pok%C3%A9mon)">Onix</a></li>
+            <img src="sprites/Sprite_front_onix.png" alt="Onix1">
+            <img src="sprites/Sprite_back_onix.png" alt="Onix2">
+            <img src="sprites/Sprite_frontY_onix.png" alt="Onix3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Voltorb_(Pok%C3%A9mon)">Voltorb</a></li>
+            <img src="sprites/Sprite_front_voltorb.png" alt="Voltorb1">
+            <img src="sprites/Sprite_back_voltorb.png" alt="Voltorb2">
+            <img src="sprites/Sprite_frontY_voltorb.png" alt="Voltorb3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Electrode_(Pok%C3%A9mon)">Electrode</a></li>
+            <img src="sprites/Sprite_front_electrode.png" alt="Electrode1">
+            <img src="sprites/Sprite_back_electrode.png" alt="Electrode2">
+            <img src="sprites/Sprite_frontY_electrode.png" alt="Electrode3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Exeggcute_(Pok%C3%A9mon)">Exeggcute</a></li>
+            <img src="sprites/Sprite_front_exeggcute.png" alt="Exeggcute1">
+            <img src="sprites/Sprite_back_exeggcute.png" alt="Exeggcute2">
+            <img src="sprites/Sprite_frontY_exeggcute.png" alt="Exeggcute3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Exeggutor_(Pok%C3%A9mon)">Exeggutor</a></li>
+            <img src="sprites/Sprite_front_exeggutor.png" alt="Exeggutor1">
+            <img src="sprites/Sprite_back_exeggutor.png" alt="Exeggutor2">
+            <img src="sprites/Sprite_frontY_exeggutor.png" alt="Exeggutor3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Lickitung_(Pok%C3%A9mon)">Lickitung</a></li>
+            <img src="sprites/Sprite_front_lickitung.png" alt="Lickitung1">
+            <img src="sprites/Sprite_back_lickitung.png" alt="Lickitung2">
+            <img src="sprites/Sprite_frontY_lickitung.png" alt="Lickitung3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Koffing_(Pok%C3%A9mon)">Koffing</a></li>
+            <img src="sprites/Sprite_front_koffing.png" alt="Koffing1">
+            <img src="sprites/Sprite_back_koffing.png" alt="Koffing2">
+            <img src="sprites/Sprite_frontY_koffing.png" alt="Koffing3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Weezing_(Pok%C3%A9mon)">Weezing</a></li>
+            <img src="sprites/Sprite_front_weezing.png" alt="Weezing1">
+            <img src="sprites/Sprite_back_weezing.png" alt="Weezing2">
+            <img src="sprites/Sprite_frontY_weezing.png" alt="Weezing3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Chansey_(Pok%C3%A9mon)">Chansey</a></li>
+            <img src="sprites/Sprite_front_chansey.png" alt="Chansey1">
+            <img src="sprites/Sprite_back_chansey.png" alt="Chansey2">
+            <img src="sprites/Sprite_frontY_chansey.png" alt="Chansey3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Tangela_(Pok%C3%A9mon)">Tangela</a></li>
+            <img src="sprites/Sprite_front_tangela.png" alt="Tangela1">
+            <img src="sprites/Sprite_back_tangela.png" alt="Tangela2">
+            <img src="sprites/Sprite_frontY_tangela.png" alt="Tangela3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Ditto_(Pok%C3%A9mon)">Ditto</a></li>
+            <img src="sprites/Sprite_front_ditto.png" alt="Ditto1">
+            <img src="sprites/Sprite_back_ditto.png" alt="Ditto2">
+            <img src="sprites/Sprite_frontY_ditto.png" alt="Ditto3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Porygon_(Pok%C3%A9mon)">Porygon</a></li>
+            <img src="sprites/Sprite_front_porygon.png" alt="Porygon1">
+            <img src="sprites/Sprite_back_porygon.png" alt="Porygon2">
+            <img src="sprites/Sprite_frontY_porygon.png" alt="Porygon3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Nidoking_(Pok%C3%A9mon)">Nidoking</a></li>
+            <img src="sprites/Sprite_front_nidoking.png" alt="Nidoking1">
+            <img src="sprites/Sprite_back_nidoking.png" alt="Nidoking2">
+            <img src="sprites/Sprite_frontY_nidoking.png" alt="Nidoking3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Nidoqueen_(Pok%C3%A9mon)">Nidoqueen</a></li>
+            <img src="sprites/Sprite_front_nidoqueen.png" alt="Nidoqueen1">
+            <img src="sprites/Sprite_back_nidoqueen.png" alt="Nidoqueen2">
+            <img src="sprites/Sprite_frontY_nidoqueen.png" alt="Nidoqueen3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Clefairy_(Pok%C3%A9mon)">Clefairy</a></li>
+            <img src="sprites/Sprite_front_clefairy.png" alt="Clefairy1">
+            <img src="sprites/Sprite_back_clefairy.png" alt="Clefairy2">
+            <img src="sprites/Sprite_frontY_clefairy.png" alt="Clefairy3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Clefable_(Pok%C3%A9mon)">Clefable</a></li>
+            <img src="sprites/Sprite_front_clefable.png" alt="Clefable1">
+            <img src="sprites/Sprite_back_clefable.png" alt="Clefable2">
+            <img src="sprites/Sprite_frontY_clefable.png" alt="Clefable3">
+        </ul>
+        <ul><p>Animales Terrestres</p>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Rattata_(Pok%C3%A9mon)">Rattata</a></li>
+            <img src="sprites/Sprite_front_rattata.png" alt="Rattata1">
+            <img src="sprites/Sprite_back_rattata.png" alt="Rattata2">
+            <img src="sprites/Sprite_frontY_rattata.png" alt="Rattata3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Raticate_(Pok%C3%A9mon)">Raticate</a></li>
+            <img src="sprites/Sprite_front_raticate.png" alt="Raticate1">
+            <img src="sprites/Sprite_back_raticate.png" alt="Raticate2">
+            <img src="sprites/Sprite_frontY_raticate.png" alt="Raticate3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Pikachu_(Pok%C3%A9mon)">Pikachu</a></li>
+            <img src="sprites/Sprite_front_pikachu.png" alt="Pikachu1">
+            <img src="sprites/Sprite_back_pikachu.png" alt="Pikachu2">
+            <img src="sprites/Sprite_frontY_pikachu.png" alt="Pikachu3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Raichu_(Pok%C3%A9mon)">Raichu</a></li>
+            <img src="sprites/Sprite_front_raichu.png" alt="Raichu1">
+            <img src="sprites/Sprite_back_raichu.png" alt="Raichu2">
+            <img src="sprites/Sprite_frontY_raichu.png" alt="Raichu3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Sandshrew_(Pok%C3%A9mon)">Sandshrew</a></li>
+            <img src="sprites/Sprite_front_sandshrew.png" alt="Sandshrew1">
+            <img src="sprites/Sprite_back_sandshrew.png" alt="Sandshrew2">
+            <img src="sprites/Sprite_frontY_sandshrew.png" alt="Sandshrew3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Sandslash_(Pok%C3%A9mon)">Sandslash</a></li>
+            <img src="sprites/Sprite_front_sandslash.png" alt="Sandslash1">
+            <img src="sprites/Sprite_back_sandslash.png" alt="Sandslash2">
+            <img src="sprites/Sprite_frontY_sandslash.png" alt="Sandslash3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Diglett_(Pok%C3%A9mon)">Diglett</a></li>
+            <img src="sprites/Sprite_front_diglett.png" alt="Diglett1">
+            <img src="sprites/Sprite_back_diglett.png" alt="Diglett2">
+            <img src="sprites/Sprite_frontY_diglett.png" alt="Diglett3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Dugtrio_(Pok%C3%A9mon)">Dugtrio</a></li>
+            <img src="sprites/Sprite_front_dugtrio.png" alt="Dugtrio1">
+            <img src="sprites/Sprite_back_dugtrio.png" alt="Dugtrio2">
+            <img src="sprites/Sprite_frontY_dugtrio.png" alt="Dugtrio3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Meowth_(Pok%C3%A9mon)">Meowth</a></li>
+            <img src="sprites/Sprite_front_meowth.png" alt="Meowth1">
+            <img src="sprites/Sprite_back_meowth.png" alt="Meowth2">
+            <img src="sprites/Sprite_frontY_meowth.png" alt="Meowth3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Persian_(Pok%C3%A9mon)">Persian</a></li>
+            <img src="sprites/Sprite_front_persian.png" alt="Persian1">
+            <img src="sprites/Sprite_back_persian.png" alt="Persian2">
+            <img src="sprites/Sprite_frontY_persian.png" alt="Persian3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Growlithe_(Pok%C3%A9mon)">Growlithe</a></li>
+            <img src="sprites/Sprite_front_growlithe.png" alt="Growlithe1">
+            <img src="sprites/Sprite_back_growlithe.png" alt="Growlithe2">
+            <img src="sprites/Sprite_frontY_growlithe.png" alt="Growlithe3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Arcanine_(Pok%C3%A9mon)">Arcanine</a></li>
+            <img src="sprites/Sprite_front_arcanine.png" alt="Arcanine1">
+            <img src="sprites/Sprite_back_arcanine.png" alt="Arcanine2">
+            <img src="sprites/Sprite_frontY_arcanine.png" alt="Arcanine3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Ponyta_(Pok%C3%A9mon)">Ponyta</a></li>
+            <img src="sprites/Sprite_front_ponyta.png" alt="Ponyta1">
+            <img src="sprites/Sprite_back_ponyta.png" alt="Ponyta2">
+            <img src="sprites/Sprite_frontY_ponyta.png" alt="Ponyta3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Rapidash_(Pok%C3%A9mon)">Rapidash</a></li>
+            <img src="sprites/Sprite_front_rapidash.png" alt="Rapidash1">
+            <img src="sprites/Sprite_back_rapidash.png" alt="Rapidash2">
+            <img src="sprites/Sprite_frontY_rapidash.png" alt="Rapidash3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Slowpoke_(Pok%C3%A9mon)">Slowpoke</a></li>
+            <img src="sprites/Sprite_front_slowpoke.png" alt="Slowpoke1">
+            <img src="sprites/Sprite_back_slowpoke.png" alt="Slowpoke2">
+            <img src="sprites/Sprite_frontY_slowpoke.png" alt="Slowpoke3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Slowbro_(Pok%C3%A9mon)">Slowbro</a></li>
+            <img src="sprites/Sprite_front_slowbro.png" alt="Slowbro1">
+            <img src="sprites/Sprite_back_slowbro.png" alt="Slowbro2">
+            <img src="sprites/Sprite_frontY_slowbro.png" alt="Slowbro3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Kangaskhan_(Pok%C3%A9mon)">Kangaskhan</a></li>
+            <img src="sprites/Sprite_front_kangaskhan.png" alt="Kangaskhan1">
+            <img src="sprites/Sprite_back_kangaskhan.png" alt="Kangaskhan2">
+            <img src="sprites/Sprite_frontY_kangaskhan.png" alt="Kangaskhan3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Eevee_(Pok%C3%A9mon)">Eevee</a></li>
+            <img src="sprites/Sprite_front_eevee.png" alt="Eevee1">
+            <img src="sprites/Sprite_back_eevee.png" alt="Eevee2">
+            <img src="sprites/Sprite_frontY_eevee.png" alt="Eevee3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Jolteon_(Pok%C3%A9mon)">Jolteon</a></li>
+            <img src="sprites/Sprite_front_jolteon.png" alt="Jolteon1">
+            <img src="sprites/Sprite_back_jolteon.png" alt="Jolteon2">
+            <img src="sprites/Sprite_frontY_jolteon.png" alt="Jolteon3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Flareon_(Pok%C3%A9mon)">Flareon</a></li>
+            <img src="sprites/Sprite_front_flareon.png" alt="Flareon1">
+            <img src="sprites/Sprite_back_flareon.png" alt="Flareon2">
+            <img src="sprites/Sprite_frontY_flareon.png" alt="Flareon3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Vaporeon_(Pok%C3%A9mon)">Vaporeon</a></li>
+            <img src="sprites/Sprite_front_vaporeon.png" alt="Vaporeon1">
+            <img src="sprites/Sprite_back_vaporeon.png" alt="Vaporeon2">
+            <img src="sprites/Sprite_frontY_vaporeon.png" alt="Vaporeon3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Tauros_(Pok%C3%A9mon)">Tauros</a></li>
+            <img src="sprites/Sprite_front_tauros.png" alt="Tauros1">
+            <img src="sprites/Sprite_back_tauros.png" alt="Tauros2">
+            <img src="sprites/Sprite_frontY_tauros.png" alt="Tauros3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Ekans_(Pok%C3%A9mon)">Ekans</a></li>
+            <img src="sprites/Sprite_front_ekans.png" alt="Ekans1">
+            <img src="sprites/Sprite_back_ekans.png" alt="Ekans2">
+            <img src="sprites/Sprite_frontY_ekans.png" alt="Ekans3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Arbok_(Pok%C3%A9mon)">Arbok</a></li>
+            <img src="sprites/Sprite_front_arbok.png" alt="Arbok1">
+            <img src="sprites/Sprite_back_arbok.png" alt="Arbok2">
+            <img src="sprites/Sprite_frontY_arbok.png" alt="Arbok3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Nidoran%E2%99%82_(Pok%C3%A9mon)">Nidoran♂︎</a></li>
+            <img src="sprites/Sprite_front_nidoranm.png" alt="Nidoran♂︎1">
+            <img src="sprites/Sprite_back_nidoranm.png" alt="Nidoran♂︎2">
+            <img src="sprites/Sprite_frontY_nidoranm.png" alt="Nidoran♂︎3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Nidorino_(Pok%C3%A9mon)">Nidorino</a></li>
+            <img src="sprites/Sprite_front_nidorino.png" alt="Nidorino1">
+            <img src="sprites/Sprite_back_nidorino.png" alt="Nidorino2">
+            <img src="sprites/Sprite_frontY_nidorino.png" alt="Nidorino3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Nidoran%E2%99%80_(Pok%C3%A9mon)">Nidoran♀</a></li>
+            <img src="sprites/Sprite_front_nidoranf.png" alt="Nidoran♀1">
+            <img src="sprites/Sprite_back_nidoranf.png" alt="Nidoran♀2">
+            <img src="sprites/Sprite_frontY_nidoranf.png" alt="Nidoran♀3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Nidorina_(Pok%C3%A9mon)">Nidorina</a></li>
+            <img src="sprites/Sprite_front_nidorina.png" alt="Nidorina1">
+            <img src="sprites/Sprite_back_nidorina.png" alt="Nidorina2">
+            <img src="sprites/Sprite_frontY_nidorina.png" alt="Nidorina3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Vulpix_(Pok%C3%A9mon)">Vulpix</a></li>
+            <img src="sprites/Sprite_front_vulpix.png" alt="Vulpix1">
+            <img src="sprites/Sprite_back_vulpix.png" alt="Vulpix2">
+            <img src="sprites/Sprite_frontY_vulpix.png" alt="Vulpix3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Ninetales_(Pok%C3%A9mon)">Ninetales</a></li>
+            <img src="sprites/Sprite_front_ninetales.png" alt="Ninetales1">
+            <img src="sprites/Sprite_back_ninetales.png" alt="Ninetales2">
+            <img src="sprites/Sprite_frontY_ninetales.png" alt="Ninetales3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Rhyhorn_(Pok%C3%A9mon)">Rhyhorn</a></li>
+            <img src="sprites/Sprite_front_rhyhorn.png" alt="Rhyhorn1">
+            <img src="sprites/Sprite_back_rhyhorn.png" alt="Rhyhorn2">
+            <img src="sprites/Sprite_frontY_rhyhorn.png" alt="Rhyhorn3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Rhydon_(Pok%C3%A9mon)">Rhydon</a></li>
+            <img src="sprites/Sprite_front_rhydon.png" alt="Rhydon1">
+            <img src="sprites/Sprite_back_rhydon.png" alt="Rhydon2">
+            <img src="sprites/Sprite_frontY_rhydon.png" alt="Rhydon3">
+        </ul>
+        <ul><p>Animales Acuaticos</p>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Poliwag_(Pok%C3%A9mon)">Poliwag</a></li>
+            <img src="sprites/Sprite_front_poliwag.png" alt="Poliwag1">
+            <img src="sprites/Sprite_back_poliwag.png" alt="Poliwag2">
+            <img src="sprites/Sprite_frontY_poliwag.png" alt="Poliwag3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Seel_(Pok%C3%A9mon)">Seel</a></li>
+            <img src="sprites/Sprite_front_seel.png" alt="Seel1">
+            <img src="sprites/Sprite_back_seel.png" alt="Seel2">
+            <img src="sprites/Sprite_frontY_seel.png" alt="Seel3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Dewgong_(Pok%C3%A9mon)">Dewgong</a></li>
+            <img src="sprites/Sprite_front_dewgong.png" alt="Dewgong1">
+            <img src="sprites/Sprite_back_dewgong.png" alt="Dewgong2">
+            <img src="sprites/Sprite_frontY_dewgong.png" alt="Dewgong3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Tentacool_(Pok%C3%A9mon)">Tentacool</a></li>
+            <img src="sprites/Sprite_front_tentacool.png" alt="Tentacool1">
+            <img src="sprites/Sprite_back_tentacool.png" alt="Tentacool2">
+            <img src="sprites/Sprite_frontY_tentacool.png" alt="Tentacool3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Tentacruel_(Pok%C3%A9mon)">Tentacruel</a></li>
+            <img src="sprites/Sprite_front_tentacruel.png" alt="Tentacruel1">
+            <img src="sprites/Sprite_back_tentacruel.png" alt="Tentacruel2">
+            <img src="sprites/Sprite_frontY_tentacruel.png" alt="Tentacruel3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Shellder_(Pok%C3%A9mon)">Shellder</a></li>
+            <img src="sprites/Sprite_front_shellder.png" alt="Shellder1">
+            <img src="sprites/Sprite_back_shellder.png" alt="Shellder2">
+            <img src="sprites/Sprite_frontY_shellder.png" alt="Shellder3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Cloyster_(Pok%C3%A9mon)">Cloyster</a></li>
+            <img src="sprites/Sprite_front_cloyster.png" alt="Cloyster1">
+            <img src="sprites/Sprite_back_cloyster.png" alt="Cloyster2">
+            <img src="sprites/Sprite_frontY_cloyster.png" alt="Cloyster3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Krabby_(Pok%C3%A9mon)">Krabby</a></li>
+            <img src="sprites/Sprite_front_krabby.png" alt="Krabby1">
+            <img src="sprites/Sprite_back_krabby.png" alt="Krabby2">
+            <img src="sprites/Sprite_frontY_krabby.png" alt="Krabby3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Kingler_(Pok%C3%A9mon)">Kingler</a></li>
+            <img src="sprites/Sprite_front_kingler.png" alt="Kingler1">
+            <img src="sprites/Sprite_back_kingler.png" alt="Kingler2">
+            <img src="sprites/Sprite_frontY_kingler.png" alt="Kingler3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Horsea_(Pok%C3%A9mon)">Horsea</a></li>
+            <img src="sprites/Sprite_front_horsea.png" alt="Horsea1">
+            <img src="sprites/Sprite_back_horsea.png" alt="Horsea2">
+            <img src="sprites/Sprite_frontY_horsea.png" alt="Horsea3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Seadra_(Pok%C3%A9mon)">Seadra</a></li>
+            <img src="sprites/Sprite_front_seadra.png" alt="Seadra1">
+            <img src="sprites/Sprite_back_seadra.png" alt="Seadra2">
+            <img src="sprites/Sprite_frontY_seadra.png" alt="Seadra3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Goldeen_(Pok%C3%A9mon)">Goldeen</a></li>
+            <img src="sprites/Sprite_front_goldeen.png" alt="Goldeen1">
+            <img src="sprites/Sprite_back_goldeen.png" alt="Goldeen2">
+            <img src="sprites/Sprite_frontY_goldeen.png" alt="Goldeen3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Seaking_(Pok%C3%A9mon)">Seaking</a></li>
+            <img src="sprites/Sprite_front_seaking.png" alt="Seaking1">
+            <img src="sprites/Sprite_back_seaking.png" alt="Seaking2">
+            <img src="sprites/Sprite_frontY_seaking.png" alt="Seaking3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Staryu_(Pok%C3%A9mon)">Staryu</a></li>
+            <img src="sprites/Sprite_front_staryu.png" alt="Staryu1">
+            <img src="sprites/Sprite_back_staryu.png" alt="Staryu2">
+            <img src="sprites/Sprite_frontY_staryu.png" alt="Staryu3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Starmie_(Pok%C3%A9mon)">Starmie</a></li>
+            <img src="sprites/Sprite_front_starmie.png" alt="Starmie1">
+            <img src="sprites/Sprite_back_starmie.png" alt="Starmie2">
+            <img src="sprites/Sprite_frontY_starmie.png" alt="Starmie3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Magikarp_(Pok%C3%A9mon)">Magikarp</a></li>
+            <img src="sprites/Sprite_front_magikarp.png" alt="Magikarp1">
+            <img src="sprites/Sprite_back_magikarp.png" alt="Magikarp2">
+            <img src="sprites/Sprite_frontY_magikarp.png" alt="Magikarp3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Gyarados_(Pok%C3%A9mon)">Gyarados</a></li>
+            <img src="sprites/Sprite_front_gyarados.png" alt="Gyarados1">
+            <img src="sprites/Sprite_back_gyarados.png" alt="Gyarados2">
+            <img src="sprites/Sprite_frontY_gyarados.png" alt="Gyarados3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Lapras_(Pok%C3%A9mon)">Lapras</a></li>
+            <img src="sprites/Sprite_front_lapras.png" alt="Lapras1">
+            <img src="sprites/Sprite_back_lapras.png" alt="Lapras2">
+            <img src="sprites/Sprite_frontY_lapras.png" alt="Lapras3">
+        </ul>
+        <ul><p>Fosiles</p>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Omanyte_(Pok%C3%A9mon)">Omanyte</a></li>
+            <img src="sprites/Sprite_front_omanyte.png" alt="Omanyte1">
+            <img src="sprites/Sprite_back_omanyte.png" alt="Omanyte2">
+            <img src="sprites/Sprite_frontY_omanyte.png" alt="Omanyte3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Omastar_(Pok%C3%A9mon)">Omastar</a></li>
+            <img src="sprites/Sprite_front_omastar.png" alt="Omastar1">
+            <img src="sprites/Sprite_back_omastar.png" alt="Omastar2">
+            <img src="sprites/Sprite_frontY_omastar.png" alt="Omastar3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Kabuto_(Pok%C3%A9mon)">Kabuto</a></li>
+            <img src="sprites/Sprite_front_kabuto.png" alt="Kabuto1">
+            <img src="sprites/Sprite_back_kabuto.png" alt="Kabuto2">
+            <img src="sprites/Sprite_frontY_kabuto.png" alt="Kabuto3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Kabutops_(Pok%C3%A9mon)">Kabutops</a></li>
+            <img src="sprites/Sprite_front_kabutops.png" alt="Kabutops1">
+            <img src="sprites/Sprite_back_kabutops.png" alt="Kabutops2">
+            <img src="sprites/Sprite_frontY_kabutops.png" alt="Kabutops3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Aerodactyl_(Pok%C3%A9mon)">Aerodactyl</a></li>
+            <img src="sprites/Sprite_front_aerodactyl.png" alt="Aerodactyl1">
+            <img src="sprites/Sprite_back_aerodactyl.png" alt="Aerodactyl2">
+            <img src="sprites/Sprite_frontY_aerodactyl.png" alt="Aerodactyl3">
+        </ul>
+        <ul><p>Pseudolegendarios</p>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Dratini_(Pok%C3%A9mon)">Dratini</a></li>
+            <img src="sprites/Sprite_front_dratini.png" alt="Dratini1">
+            <img src="sprites/Sprite_back_dratini.png" alt="Dratini2">
+            <img src="sprites/Sprite_frontY_dratini.png" alt="Dratini3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Dragonair_(Pok%C3%A9mon)">Dragonair</a></li>
+            <img src="sprites/Sprite_front_dragonair.png" alt="Dragonair1">
+            <img src="sprites/Sprite_back_dragonair.png" alt="Dragonair2">
+            <img src="sprites/Sprite_frontY_dragonair.png" alt="Dragonair3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Dragonite_(Pok%C3%A9mon)">Dragonite</a></li>
+            <img src="sprites/Sprite_front_dragonite.png" alt="Dragonite1">
+            <img src="sprites/Sprite_back_dragonite.png" alt="Dragonite2">
+            <img src="sprites/Sprite_frontY_dragonite.png" alt="Dragonite3">
+        </ul>
+        <ul><p>Legendarios</p>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Articuno_(Pok%C3%A9mon)">Articuno</a></li>
+            <img src="sprites/Sprite_front_articuno.png" alt="Articuno1">
+            <img src="sprites/Sprite_back_articuno.png" alt="Articuno2">
+            <img src="sprites/Sprite_frontY_articuno.png" alt="Articuno3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Zapdos_(Pok%C3%A9mon)">Zapdos</a></li>
+            <img src="sprites/Sprite_front_zapdos.png" alt="Zapdos1">
+            <img src="sprites/Sprite_back_zapdos.png" alt="Zapdos2">
+            <img src="sprites/Sprite_frontY_zapdos.png" alt="Zapdos3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Moltres_(Pok%C3%A9mon)">Moltres</a></li>
+            <img src="sprites/Sprite_front_moltres.png" alt="Moltres1">
+            <img src="sprites/Sprite_back_moltres.png" alt="Moltres2">
+            <img src="sprites/Sprite_frontY_moltres.png" alt="Moltres3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Mewtwo_(Pok%C3%A9mon)">Mewtwo</a></li>
+            <img src="sprites/Sprite_front_mewtwo.png" alt="Mewtwo1">
+            <img src="sprites/Sprite_back_mewtwo.png" alt="Mewtwo2">
+            <img src="sprites/Sprite_frontY_mewtwo.png" alt="Mewtwo3">
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Mew_(Pok%C3%A9mon)">Mew</a></li>
+            <img src="sprites/Sprite_front_mew.png" alt="Mew1">
+            <img src="sprites/Sprite_back_mew.png" alt="Mew2">
+            <img src="sprites/Sprite_frontY_mew.png" alt="Mew3">
+        </ul>
+    </body>
+</html>
