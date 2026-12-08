@@ -1,7 +1,7 @@
 html {
-    background-color: lightgray;
-    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
-      text-align: center;
+background-color: lightgray;
+font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+text-align: center;
 }
 
 h1 {
@@ -177,8 +177,56 @@ table,th {
      .texto_dragon{
         color: navy
  }
-   
 
+summary {
+  cursor: pointer;
+  padding: 12px 16px;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+/* Botón principal */
+.menu > summary {
+  background: #d62839;
+  color: white;
+}
+
+/* Botón de cada tipo */
+.tipo {
+  margin-top: 6px;
+}
+
+.tipo > summary {
+  color: #111;
+}
+
+/* Lista de Pokémon */
+ul {
+  background: white;
+  margin: 4px 0 0;
+  padding: 10px 16px 10px 36px;
+  border-radius: 8px;
+  line-height: 1.8;
+}
+
+/* Colores de los tipos */
+.normal > summary { background: #c6c6a7; }
+.fuego > summary { background: #f5a05a; }
+.agua > summary { background: #8fb2f5; }
+.planta > summary { background: #98d478; }
+.electrico > summary { background: #f9dc5c; }
+.hielo > summary { background: #b4e2e2; }
+.lucha > summary { background: #e0726b; }
+.veneno > summary { background: #c883c7; }
+.tierra > summary { background: #e5c883; }
+.volador > summary { background: #c3b1f5; }
+.psiquico > summary { background: #fa8fb0; }
+.bicho > summary { background: #c2d13f; }
+.roca > summary { background: #cdb65a; }
+.fantasma > summary { background: #a28cc4; }
+.dragon > summary { background: #a27dfa; }
+.acero > summary { background: #c4c4da; }
+.hada > summary { background: #f4bdc9; }
    
    
    
