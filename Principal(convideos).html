@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="es-ES">
+    <head>
+        <title>Proyecto Adrián Alberto y Hugo</title>
+        <meta charset="utf-8">
+        <link rel="stylesheet" type="text/css" href="estilopágina.css">
+    </head>
+    <body>
+        <h1>1ª Generación de Pokemon</h1>
+        <p>Esta página es una microguía de mecanicas y de los pokemons de la 1ª Generación, recogiendo los juegos de Pokemon Rojo, Azul y Amarillo, de lanzamiento internacional</p>
+        <h2>Mecanicas</h2>
+        <ul>
+            <li></li>
+        </ul>
+        <h3>Tipos de los pokemon y ataques</h3>
+        <p>Cada pokemon y ataque tiene unos tipos asociados a estos, habiendo un total de 15: <strong>normal</strong>, <strong>lucha</strong>, <strong>volador</strong>,<br>
+        <strong>veneno</strong>, <strong>tierra</strong>, <strong>roca</strong>, <strong>bicho</strong>, <strong>fantasma</strong>, <strong>fuego</strong>, <strong>agua</strong> ,<strong>planta</strong>, <strong>eléctrico</strong>, <strong>psíquico</strong>, <strong>hielo</strong> o <strong>dragón</strong>. <br>
+       
+        Cada tipo tiene una serie de ventajas contra otros, donde ataques de un tipo específico causarán<br>
+        más o menos daño a un pokemon dependiendo de su tipo, a esto se le llama eficacia, y conlleva a 4 situaciones:<br>
+        <ol>
+            <li>Un ataque es neutro contra el objetivo (x1).</li>
+            <li>Un ataque es supereficaz contra el objetivo, y este recibe el <mark class="celda_verde">doble</mark> de daño por ataques de ese tipo (x2).</li>
+            <li>Un ataque es poco eficaz contra el objetivo, y este recibe la <mark class="celda_roja">mitad</mark> del daño por ataques de ese tipo (x1/2).</li>
+            <li>Un pokemon no es afectado por el ataque, y <mark class="celda_gris">no recibe</mark> daño por ataques de ese tipo (x0).</li>
+        </ol>
+        </p>
+        <br>
+        <p>A continuación encontrareis una tabla indicando lo que sucede cuando un pokemon es atacado por<br>
+        un ataque del tipo indicado.</p>
+        
+        <table>
+            <caption>
+                -Efectividad de tipos-<br>
+Tipo del pokemon defensor (1ª Fila) | Tipo del ataque (1ªcolumna)
+            </caption>
+            <thead>
+                <tr>
+                    <th>Tipo</th>
+                    <th class="texto_normal">Normal</th>
+                    <th class="texto_lucha">Lucha</th>
+                    <th class="texto_volador">Volador</th>
+                    <th class="texto_veneno">Veneno</th>
+                    <th class="texto_tierra">Tierra</th>
+                    <th class="texto_roca">Roca</th>
+                    <th class="texto_bicho">Bicho</th>
+                    <th class="texto_fantasma">Fantasma</th>
+                    <th class="texto_fuego">Fuego</th>
+                    <th class="texto_agua">Agua</th>
+                    <th class="texto_planta">Planta</th>
+                    <th class="texto_electrico">Eléctrico</th>
+                    <th class="texto_psiquico">Psíquico</th>
+                    <th class="texto_hielo">Hielo</th>
+                    <th class="texto_dragon">Dragón</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <th class="texto_normal">Normal</th>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td class="celda_roja">x1/2</td>
+                    <td>x1</td>
+                    <td class="celda_gris">x0</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                </tr>
+                <tr>
+                    <th class="texto_lucha">Lucha</th>
+                    <td class="celda_verde">x2</td>
+                    <td>x1</td>
+                    <td class="celda_roja">x1/2</td>
+                    <td class="celda_roja">x1/2</td>
+                    <td>x1</td>
+                    <td class="celda_verde">x2</td>
+                    <td class="celda_roja">x1/2</td>
+                    <td class="celda_gris">x0</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td class="celda_roja">x1/2</td>
+                    <td class="celda_verde">x2</td>
+                    <td>x1</td>
+                </tr>
+                <tr>
+                    <th class="texto_volador">Volador</th>
+                    <td>x1</td>
+                    <td class="celda_verde">x2</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td class="celda_roja">x1/2</td>
+                    <td class="celda_verde">x2</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td class="celda_verde">x2</td>
+                    <td class="celda_roja">x1/2</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                </tr>
+                <tr>
+                    <th class="texto_veneno">Veneno</th>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td class="celda_roja">x1/2</td>
+                    <td class="celda_roja">x1/2</td>
+                    <td class="celda_roja">x1/2</td>
+                    <td class="celda_verde">x2</td>
+                    <td class="celda_roja">x1/2</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td class="celda_verde">x2</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                </tr>
+                <tr>
+                    <th class="texto_tierra">Tierra</th>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td class="celda_gris">x0</td>
+                    <td class="celda_verde">x2</td>
+                    <td>x1</td>
+                    <td class="celda_verde">x2</td>
+                    <td class="celda_roja">x1/2</td>
+                    <td>x1</td>
+                    <td class="celda_verde">x2</td>
+                    <td>x1</td>
+                    <td class="celda_roja">x1/2</td>
+                    <td class="celda_verde">x2</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                </tr>
+                <tr>
+                    <th class="texto_roca">Roca</th>
+                    <td>x1</td>
+                    <td class="celda_roja">x1/2</td>
+                    <td class="celda_verde">x2</td>
+                    <td>x1</td>
+                    <td class="celda_roja">x1/2</td>
+                    <td>x1</td>
+                    <td class="celda_verde">x2</td>
+                    <td>x1</td>
+                    <td class="celda_verde">x2</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                </tr>
+                <tr>
+                    <th class="texto_bicho">Bicho</th>
+                    <td>x1</td>
+                    <td class="celda_roja">x1/2</td>
+                    <td class="celda_roja">x1/2</td>
+                    <td class="celda_verde">x2</td>
+                    <td class="celda_roja">x1/2</td>
+                    <td class="celda_roja">x1/2</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td class="celda_roja">x1/2</td>
+                    <td>x1</td>
+                    <td class="celda_verde">x2</td>
+                    <td>x1</td>
+                    <td class="celda_verde">x2</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                </tr>
+                <tr>
+                    <th class="texto_fantasma">Fantasma</th>
+                    <td class="celda_gris">x0</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td class="celda_verde">x2</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td class="celda_gris">x0</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                </tr>
+                <tr>
+                    <th class="texto_fuego">Fuego</th>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td class="celda_roja">x1/2</td>
+                    <td class="celda_verde">x2</td>
+                    <td>x1</td>
+                    <td class="celda_roja">x1/2</td>
+                    <td class="celda_roja">x1/2</td>
+                    <td class="celda_verde">x2</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td class="celda_verde">x2</td>
+                    <td class="celda_roja">x1/2</td>
+                </tr>
+                <tr>
+                    <th class="texto_agua">Agua</th>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td class="celda_verde">x2</td>
+                    <td class="celda_verde">x2</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td class="celda_verde">x2</td>
+                    <td class="celda_roja">x1/2</td>
+                    <td class="celda_roja">x1/2</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td class="celda_roja">x1/2</td>
+                </tr>
+                <tr>
+                    <th class="texto_planta">Planta</th>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td class="celda_roja">x1/2</td>
+                    <td class="celda_roja">x1/2</td>
+                    <td class="celda_verde">x2</td>
+                    <td class="celda_verde">x2</td>
+                    <td class="celda_roja">x1/2</td>
+                    <td>x1</td>
+                    <td class="celda_roja">x1/2</td>
+                    <td class="celda_verde">x2</td>
+                    <td class="celda_roja">x1/2</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td class="celda_roja">x1/2</td>
+                </tr>
+                <tr>
+                    <th class="texto_psiquico">Psíquico</th>
+                    <td>x1</td>
+                    <td class="celda_verde">x2</td>
+                    <td>x1</td>
+                    <td class="celda_verde">x2</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td class="celda_roja">x1/2</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                </tr>
+                <tr>
+                    <th class="texto_electrico">Eléctrico</th>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td class="celda_verde">x2</td>
+                    <td>x1</td>
+                    <td class="celda_gris">x0</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td class="celda_verde">x2</td>
+                    <td class="celda_roja">x1/2</td>
+                    <td class="celda_roja">x1/2</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td class="celda_roja">x1/2</td>
+                </tr>
+                <tr>
+                    <th class="texto_hielo">Hielo</th>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td class="celda_verde">x2</td>
+                    <td>x1</td>
+                    <td class="celda_verde">x2</td>
+                    <td class="celda_roja">x1/2</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td class="celda_roja">x1/2</td>
+                    <td class="celda_roja">x1/2</td>
+                    <td class="celda_verde">x2</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td class="celda_roja">x1/2</td>
+                    <td class="celda_verde">x2</td>
+                </tr>
+                <tr>
+                    <th class="texto_dragon">Dragón</th>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td>x1</td>
+                    <td class="celda_verde">x2</td>
+                </tr>
+            </tbody>
+        </table>
+        <h3>Estadísticas</h3>
+        <p>Como en todo los juegos de Pokemon, todos los pokemon tienen una serie de estadísticas que afectan de varias maneras a la jugabilidad,<br>
+        comenzando con los ps, o puntos de salud, que indican la salud de un pokemon; el ataque, que aumenta el daño de los ataques físicos;<br>
+        la defensa, que reduce el daño recibido por ataques físicos, la velocidad, que permite que un pokemon actúe antes que otro en combate<br>
+        además de facilitar la huída de un combate contra un pokemon salvaje, y finalmente, especial, que engloba tanto el aumento de daño de ataques especiales<br>
+        como la reducción de daño al recibir un ataque especial. </p>
+        
+        <h3>Combates de Pokemon Salvajes</h3>
+        <p>Al desplazarte entre rutas hay una posibilidad de entrar en un combate contra un pokemon al pasar por hierba alta,<br>
+        dentro del combate puedes elejir huir, cambiar de pokemon, usar un objeto o combatir. Elijiendo combatir se te abrirá un menú<br>
+        donde se mostraran los movimientos de tu pokemon. El combate termina cuando se debilite al pokemon salvaje, lo captures, huyas o<br>
+        cuando te quedes sin pokemon.</p>
+        <video src="pokemonsalvaje.mp4" type="video/mp4" controls="controls" preload="auto">El video no es soportado por tu navegador</video>
+       
+        <h3>Combates contra Entrenadores</h3>
+        <p>Aparte de combatir contra pokemon salvajes tambien combatiras contra otros entrenadores pokemon a lo largo del<br>
+        juego, de estos combates no se puede huir y ganaras algo de dinero al derrotar a tu oponente, aparte los pokemon<br>
+        de otros entrenadores no se pueden capturar.</p>
+        <video src="Combateentrenador.mp4" type="video/mp4" controls="controls" preload="auto">El video no es soportado por tu navegador</video>
+
+        <h3>Objetos</h3>
+        <p>A lo largo del juego iras obteniendo todo tipo de objetos que te permitiran desde atrapar nuevos pokemon curar a<br>
+        los tuyos o venderlos para ganar más dinero entre otros usos, algunos de estos tambien pueden utilizarse en los combates.<br>
+        Estos objetos se guardaran en tu bolsa, la cual en estos juegos tiene capacidad limitada, o los puedes guardar en el pc,<br>
+        aunque en caso de tenerlos en el pc no los podrás usar hasta que los devuelvas a la bolsa.</p>
+        <video src="Abrirobjetos.mp4" type="video/mp4" controls="controls" preload="auto">El video no es soportado por tu navegador</video>
+        <video src="Objetodentrocombate.mp4" type="video/mp4" controls="controls" preload="auto">El video no es soportado por tu navegador</video>
+
+        <h3>PC</h3>
+        <p>El PC sirve como almacenamiento de objetos y pokemon, donde podrás guardar objetos sin límite y es a donde irán<br>
+        los pokemon que captures siempre que los seis espacios de equipo estén llenos.</p>
+        <video src="PC.mp4" type="video/mp4" controls="controls" preload="auto">El video no es soportado por tu navegador</video>
+
+        <h3>Capturar Pokemon</h3>
+        <p>A lo largo del juegos hay zonas de hierba alta, cuevas y agua donde podras encontrarte con pokemon al moverte<br>
+        en esas zonas y una vez entres en combate con unos tendras la oportunidad de capturarlo lanzandole pokeballs<br>
+        desde la bolsa seleccionando el objeto y dandole a usar. El pokemon tendra cierta probabilidad de ser atrapado<br>
+        la cual puede ser modificada por la vida actual del pokemon y el tipo de pokeball que se utilice.</p>
+        <video src="capturapokemon.mp4" type="video/mp4" controls="controls" preload="auto">El video no es soportado por tu navegador</video>
+
+        <h3>Cambiar de Pokemon</h3>
+        <p>Hay dos formas de cambiar de pokemon: Dentro y fuera de combate. Para cambiar en combate debes de<br>
+        seleccionar el apartado pokemon dentro del menu de combate y elegir a un pokemon que no este combatiendo<br>
+        y darle a la opción de cambiar, mientras que fuera de combate el pokemon que este de primero es el que saldra<br>
+        a combatir y para cambiarlo se selecciona al pokemon le das a la opción mover y los pones en el primer puesto.</p>
+        <video src="cambiopokemon.mp4" type="video/mp4" controls="controls" preload="auto">El video no es soportado por tu navegador</video>
+
+        <h3>Huir</h3>
+        <p>Para huir de un combate simplemente se debe de seleccionar la opción huir en el menu de combate y el juego<br>
+        decidira si el jugador puede huir o no segun la velocidad de su pokemon y la del oponente.</p>
+        <video src="Escapebatalla.mp4" type="video/mp4" controls="controls" preload="auto">El video no es soportado por tu navegador</video>
+
+        <h2>Listado de Pokemon</h2>
+        <ul><p>Iniciales</p>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Bulbasaur_(Pok%C3%A9mon)">Bulbasur</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Ivysaur_(Pok%C3%A9mon)">Ivysaur</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Venusaur_(Pok%C3%A9mon)">Venusaur</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Charmander_(Pok%C3%A9mon)">Charmander</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Charmeleon_(Pok%C3%A9mon)">Charmeleon</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Charizard_(Pok%C3%A9mon)">Charizard</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Squirtle_(Pok%C3%A9mon)">Squirtle</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Wartortle_(Pok%C3%A9mon)">Wartortle</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Blastoise_(Pok%C3%A9mon)">Blastoise</a></li>
+        </ul>
+        <ul><p>Insectos</p>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Caterpie_(Pok%C3%A9mon)">Caterpie</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Metapod_(Pok%C3%A9mon)">Metapod</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Butterfree_(Pok%C3%A9mon)">Butterfree</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Weedle_(Pok%C3%A9mon)">Weedle</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Kakuna_(Pok%C3%A9mon)">Kakuna</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Beedrill_(Pok%C3%A9mon)">Beedrill</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Paras_(Pok%C3%A9mon)">Paras</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Parasect_(Pok%C3%A9mon)">Parasect</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Venonat_(Pok%C3%A9mon)">Venonat</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Venomoth_(Pok%C3%A9mon)">Venomoth</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Scyther_(Pok%C3%A9mon)">Scyther</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Pinsir_(Pok%C3%A9mon)">Pinsir</a></li>
+        </ul>
+        <ul><p>Aves</p>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Pidgey_(Pok%C3%A9mon)">Pidgey</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Pidgeotto_(Pok%C3%A9mon)">Pidgeotto</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Pidgeot_(Pok%C3%A9mon)">Pidgeot</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Spearow_(Pok%C3%A9mon)">Spearow</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Fearow_(Pok%C3%A9mon)">Fearow</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Farfetch%27d_(Pok%C3%A9mon)">Farfetch'd</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Doduo_(Pok%C3%A9mon)">Doduo</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Dodrio_(Pok%C3%A9mon)">Dodrio</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Zubat_(Pok%C3%A9mon)">Zubat</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Golbat_(Pok%C3%A9mon)">Golbat</a></li>
+        </ul>
+        <ul><p>Humanoides</p>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Abra_(Pok%C3%A9mon)">Abra</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Kadabra_(Pok%C3%A9mon)">Kadabra</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Alakazam_(Pok%C3%A9mon)">Alakazam</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Machop_(Pok%C3%A9mon)">Machop</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Machoke_(Pok%C3%A9mon)">Machoke</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Machamp_(Pok%C3%A9mon)">Machamp</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Mr._Mime_(Pok%C3%A9mon)">Mr Mime</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Drowzee_(Pok%C3%A9mon)">Drowzee</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Hypno_(Pok%C3%A9mon)">Hypno</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Cubone_(Pok%C3%A9mon)">Cubone</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Marowak_(Pok%C3%A9mon)">Marowak</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Hitmonlee_(Pok%C3%A9mon)">Hitmonlee</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Hitmonchan_(Pok%C3%A9mon)">Hitmonchan</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Poliwhirl_(Pok%C3%A9mon)">Poliwhril</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Poliwrath_(Pok%C3%A9mon)">Poliwrath</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Jynx_(Pok%C3%A9mon)">Jynx</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Electabuzz_(Pok%C3%A9mon)">Electabuzz</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Magmar_(Pok%C3%A9mon)">Magmar</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Snorlax_(Pok%C3%A9mon)">Snorlax</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Psyduck_(Pok%C3%A9mon)">Psyduck</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Golduck_(Pok%C3%A9mon)">Golduck</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Mankey_(Pok%C3%A9mon)">Mankey</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Primeape_(Pok%C3%A9mon)">Primeape</a></li>
+        </ul>
+        <ul><p>No humandoides y no animales</p>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Jigglypuff_(Pok%C3%A9mon)">Jigglypuff</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Wigglytuff_(Pok%C3%A9mon)">Wigglytuff</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Oddish_(Pok%C3%A9mon)">Oddish</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Gloom_(Pok%C3%A9mon)">Gloom</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Vileplume_(Pok%C3%A9mon)">Vilemplume</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Bellsprout_(Pok%C3%A9mon)">Bellsprout</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Weepinbell_(Pok%C3%A9mon)">Weepinbell</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Victreebel_(Pok%C3%A9mon)">Victreebell</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Geodude_(Pok%C3%A9mon)">Geodude</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Graveler_(Pok%C3%A9mon)">Graveler</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Golem_(Pok%C3%A9mon)">Golem</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Magnemite_(Pok%C3%A9mon)">Magnemite</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Magneton_(Pok%C3%A9mon)">Magneton</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Grimer_(Pok%C3%A9mon)">Grimer</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Muk_(Pok%C3%A9mon)">Muk</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Gastly_(Pok%C3%A9mon)">Gastly</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Haunter_(Pok%C3%A9mon)">Haunter</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Gengar_(Pok%C3%A9mon)">Gengar</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Onix_(Pok%C3%A9mon)">Onix</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Voltorb_(Pok%C3%A9mon)">Voltorb</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Electrode_(Pok%C3%A9mon)">Electrode</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Exeggcute_(Pok%C3%A9mon)">Exeggcute</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Exeggutor_(Pok%C3%A9mon)">Exeggutor</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Lickitung_(Pok%C3%A9mon)">Lickitung</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Koffing_(Pok%C3%A9mon)">Koffing</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Weezing_(Pok%C3%A9mon)">Weezing</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Chansey_(Pok%C3%A9mon)">Chansey</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Tangela_(Pok%C3%A9mon)">Tangela</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Ditto_(Pok%C3%A9mon)">Ditto</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Porygon_(Pok%C3%A9mon)">Porygon</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Nidoking_(Pok%C3%A9mon)">Nidoking</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Nidoqueen_(Pok%C3%A9mon)">Nidoqueen</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Clefairy_(Pok%C3%A9mon)">Clefairy</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Clefable_(Pok%C3%A9mon)">Clefable</a></li>
+        </ul>
+        <ul><p>Animales Terrestres</p>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Rattata_(Pok%C3%A9mon)">Rattata</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Raticate_(Pok%C3%A9mon)">Raticate</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Pikachu_(Pok%C3%A9mon)">Pikachu</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Raichu_(Pok%C3%A9mon)">Raichu</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Sandshrew_(Pok%C3%A9mon)">Sandshew</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Sandslash_(Pok%C3%A9mon)">Sandslash</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Diglett_(Pok%C3%A9mon)">Diglett</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Dugtrio_(Pok%C3%A9mon)">Dugtrio</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Meowth_(Pok%C3%A9mon)">Meowth</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Persian_(Pok%C3%A9mon)">Persian</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Growlithe_(Pok%C3%A9mon)">Growlithe</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Arcanine_(Pok%C3%A9mon)">Arcanine</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Ponyta_(Pok%C3%A9mon)">Ponyta</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Rapidash_(Pok%C3%A9mon)">Rapidash</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Slowpoke_(Pok%C3%A9mon)">Slowpoke</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Slowbro_(Pok%C3%A9mon)">Slowbro</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Kangaskhan_(Pok%C3%A9mon)">Kangaskhan</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Eevee_(Pok%C3%A9mon)">Eevee</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Jolteon_(Pok%C3%A9mon)">Jolteon</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Flareon_(Pok%C3%A9mon)">Flareon</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Vaporeon_(Pok%C3%A9mon)">Vaporeon</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Tauros_(Pok%C3%A9mon)">Tauros</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Ekans_(Pok%C3%A9mon)">Ekans</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Arbok_(Pok%C3%A9mon)">Arbok</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Nidoran%E2%99%82_(Pok%C3%A9mon)">Nidoran♂︎</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Nidorino_(Pok%C3%A9mon)">Nidorino</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Nidoran%E2%99%80_(Pok%C3%A9mon)">Nidoran♀</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Nidorina_(Pok%C3%A9mon)">Nidorina</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Vulpix_(Pok%C3%A9mon)">Vulpix</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Ninetales_(Pok%C3%A9mon)">Ninetales</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Rhyhorn_(Pok%C3%A9mon)">Rhyhorn</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Rhydon_(Pok%C3%A9mon)">Rhydon</a></li>
+        </ul>
+        <ul><p>Animales Acuaticos</p>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Poliwag_(Pok%C3%A9mon)">Poliwag</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Seel_(Pok%C3%A9mon)">Seel</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Dewgong_(Pok%C3%A9mon)">Dewgong</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Tentacool_(Pok%C3%A9mon)">Tentacool</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Tentacruel_(Pok%C3%A9mon)">Tentacruel</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Shellder_(Pok%C3%A9mon)">Shellder</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Cloyster_(Pok%C3%A9mon)">Cloyster</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Krabby_(Pok%C3%A9mon)">Krabby</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Kingler_(Pok%C3%A9mon)">Kingler</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Horsea_(Pok%C3%A9mon)">Horsea</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Seadra_(Pok%C3%A9mon)">Seadra</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Goldeen_(Pok%C3%A9mon)">Goldeen</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Seaking_(Pok%C3%A9mon)">Seaking</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Staryu_(Pok%C3%A9mon)">Staryu</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Starmie_(Pok%C3%A9mon)">Starmie</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Magikarp_(Pok%C3%A9mon)">Magikarp</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Gyarados_(Pok%C3%A9mon)">Gyarados</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Lapras_(Pok%C3%A9mon)">Lapras</a></li>
+        </ul>
+        <ul><p>Fosiles</p>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Omanyte_(Pok%C3%A9mon)">Omanyte</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Omastar_(Pok%C3%A9mon)">Omastar</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Kabuto_(Pok%C3%A9mon)">Kabuto</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Kabutops_(Pok%C3%A9mon)">Kabutops</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Aerodactyl_(Pok%C3%A9mon)">Aerodactyl</a></li>
+        </ul>
+        <ul><p>Pseudolegendarios</p>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Dratini_(Pok%C3%A9mon)">Dratini</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Dragonair_(Pok%C3%A9mon)">Dragonair</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Dragonite_(Pok%C3%A9mon)">Dragonite</a></li>
+        </ul>
+        <ul><p>Legendarios</p>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Articuno_(Pok%C3%A9mon)">Articuno</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Zapdos_(Pok%C3%A9mon)">Zapdos</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Moltres_(Pok%C3%A9mon)">Moltres</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Mewtwo_(Pok%C3%A9mon)">Mewtwo</a></li>
+            <li><a href="https://bulbapedia.bulbagarden.net/wiki/Mew_(Pok%C3%A9mon)">Mew</a></li>
+        </ul>
+    </body>
+</html>
