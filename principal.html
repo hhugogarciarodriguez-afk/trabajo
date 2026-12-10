@@ -9,9 +9,11 @@
     <body>
         <h1>1ª Generación de Pokemon</h1>
         <p>Esta página es una microguía de mecanicas y de los pokemons de la 1ª Generación, recogiendo los juegos de Pokemon Rojo, Azul y Amarillo, de lanzamiento internacional</p>
-        <h2>Mecanicas</h2>
-        <ol>
-            <li></li>
+          <nav>
+  <a href="#tabladetipos">Tabla de Tipos</a>
+  <a href="#mecanicas">Mecánicas</a>
+  <a href="#listado">Listado</a>
+</nav>
         </ol>
         <h3>Tipos de los pokemon y ataques</h3>
         <p>Cada pokemon y ataque tiene unos tipos asociados a estos, habiendo un total de 15: <strong>normal</strong>, <strong>lucha</strong>, <strong>volador</strong>,<br>
@@ -29,11 +31,10 @@
         <br>
         <p>A continuación encontrareis una tabla indicando lo que sucede cuando un pokemon es atacado por<br>
         un ataque del tipo indicado.</p>
-        
+        <div class="tabla-scroll">
         <table>
             <caption>
-                -Efectividad de tipos-<br>
-Tipo del pokemon defensor (1ª Fila) | Tipo del ataque (1ªcolumna)
+                <h2 id="tabladetipos">Tabla de Efectividad de Tipos</h2>
             </caption>
             <thead>
                 <tr>
@@ -328,12 +329,16 @@ Tipo del pokemon defensor (1ª Fila) | Tipo del ataque (1ªcolumna)
                 </tr>
             </tbody>
         </table>
-        <h3>Estadísticas</h3>
+        </div>
+        
+        <h2 id="mecanicas">Mecánicas</h2>
+        <h3 id="estadisticas">Estadísticas</h3>
         <p>Como en todo los juegos de Pokemon, todos los pokemon tienen una serie de estadísticas que afectan de varias maneras a la jugabilidad,<br>
         comenzando con los ps, o puntos de salud, que indican la salud de un pokemon; el ataque, que aumenta el daño de los ataques físicos;<br>
         la defensa, que reduce el daño recibido por ataques físicos, la velocidad, que permite que un pokemon actúe antes que otro en combate<br>
         además de facilitar la huída de un combate contra un pokemon salvaje, y finalmente, especial, que engloba tanto el aumento de daño de ataques especiales<br>
         como la reducción de daño al recibir un ataque especial. </p>
+        <img src="EstadisticasPokemon.jpg" alt="estadisticaspokemon" width="400" height="300">
         
         <h3>Combates de Pokemon Salvajes</h3>
         <p>Al desplazarte entre rutas hay una posibilidad de entrar en un combate contra un pokemon al pasar por hierba alta,<br>
@@ -380,7 +385,7 @@ Tipo del pokemon defensor (1ª Fila) | Tipo del ataque (1ªcolumna)
         decidira si el jugador puede huir o no segun la velocidad de su pokemon y la del oponente.</p>
         <video src="Escapebatalla.mp4" type="video/mp4" controls="controls" preload="auto">El video no es soportado por tu navegador</video>
 
-        <h2>Listado de Pokemon</h2>
+        <h2 id="listado">Listado de Pokemon</h2>
                
   <details class="menu">
     <summary>Tipos</summary>
@@ -625,7 +630,7 @@ Tipo del pokemon defensor (1ª Fila) | Tipo del ataque (1ªcolumna)
         <li><a href="https://pokemondb.net/pokedex/slowbro"><img src="https://img.pokemondb.net/sprites/red-blue/normal/slowbro.png"></a><a href="https://bulbapedia.bulbagarden.net/wiki/Slowbro_(Pok%C3%A9mon)" target="_blank">Slowbro</a></li>
         <li><a href="https://pokemondb.net/pokedex/drowzee"><img src="https://img.pokemondb.net/sprites/red-blue/normal/drowzee.png"></a><a href="https://bulbapedia.bulbagarden.net/wiki/Drowzee_(Pok%C3%A9mon)" target="_blank">Drowzee</a></li>
         <li><a href="https://pokemondb.net/pokedex/hypno"><img src="https://img.pokemondb.net/sprites/red-blue/normal/hypno.png"></a><a href="https://bulbapedia.bulbagarden.net/wiki/Hypno_(Pok%C3%A9mon)" target="_blank">Hypno</a></li>
-        <li><a href="https://pokemondb.net/pokedex/exeggcute"><img src="https://img.pokemondb.net/sprites/red-blue/normal/exeggcute"></a><a href="https://bulbapedia.bulbagarden.net/wiki/Exeggcute_(Pok%C3%A9mon)" target="_blank">Exeggcute</a></li>
+        <li><a href="https://pokemondb.net/pokedex/exeggcute"><img src="https://img.pokemondb.net/sprites/red-blue/normal/exeggcute.png"></a><a href="https://bulbapedia.bulbagarden.net/wiki/Exeggcute_(Pok%C3%A9mon)" target="_blank">Exeggcute</a></li>
         <li><a href="https://pokemondb.net/pokedex/exeggutor"><img src="https://img.pokemondb.net/sprites/red-blue/normal/exeggutor.png"></a><a href="https://bulbapedia.bulbagarden.net/wiki/Exeggutor_(Pok%C3%A9mon)" target="_blank">Exeggutor</a></li>
         <li><a href="https://pokemondb.net/pokedex/starmie"><img src="https://img.pokemondb.net/sprites/red-blue/normal/starmie.png"></a><a href="https://bulbapedia.bulbagarden.net/wiki/Starmie_(Pok%C3%A9mon)" target="_blank">Starmie</a></li>
         <li><a href="https://pokemondb.net/pokedex/mr-mime"><img src="https://img.pokemondb.net/sprites/red-blue/normal/mr-mime.png"></a><a href="https://bulbapedia.bulbagarden.net/wiki/Mr._Mime_(Pok%C3%A9mon)" target="_blank">Mr. Mime</a></li>
@@ -686,7 +691,6 @@ Tipo del pokemon defensor (1ª Fila) | Tipo del ataque (1ªcolumna)
         <li><a href="https://pokemondb.net/pokedex/dragonair"><img src="https://img.pokemondb.net/sprites/red-blue/normal/dragonair.png"></a><a href="https://bulbapedia.bulbagarden.net/wiki/Dragonair_(Pok%C3%A9mon)" target="_blank">Dragonair</a></li>
         <li><a href="https://pokemondb.net/pokedex/dragonite"><img src="https://img.pokemondb.net/sprites/red-blue/normal/dragonite.png"></a><a href="https://bulbapedia.bulbagarden.net/wiki/Dragonite_(Pok%C3%A9mon)" target="_blank">Dragonite</a></li>
       </ul>
-    </details>
   </details>
     </body>
 </html>
