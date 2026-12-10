@@ -96,7 +96,7 @@ a:hover {
         
 }
 
-table,th {
+table,th ,td {
     border: 1px solid black;
     border-collapse: collapse;
     padding: 10px;   
@@ -178,6 +178,8 @@ table,th {
         color: navy
  }
 
+
+/* Estilos para el menú de tipos */
 summary {
   cursor: pointer;
   padding: 12px 16px;
@@ -226,6 +228,40 @@ ul {
 .fantasma > summary { background: #a28cc4; }
 .dragon > summary { background: #a27dfa; }
 
-   
-   
-   
+/* Estilos para el menú desplegable */
+nav {
+  display: flex;
+  justify-content: space-around;
+  background: #454142;
+  padding: 10px;
+  border-radius: 8px;
+}
+nav a { color: white; font-weight: bold; }
+
+/* Estilos para el video */
+.contenedor-video {
+ width: 100%;
+ max-width: 600px;
+}   
+   video {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+
+/* Estilos para la tabla */
+    .tabla-scroll {
+  max-width: 100%;      
+  overflow-x: auto;     
+  margin: 0 auto;
+}
+
+table {
+  margin: 0 auto;      
+  font-size: 14px;       
+}
+
+th, td {
+  border: 1px solid black;
+  padding: 4px 6px;      
+  text-align: center;
+}
